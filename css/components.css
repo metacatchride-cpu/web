@@ -69,3 +69,24 @@ dialog::backdrop{background:rgba(15,34,30,.75)}
 .lang.l4 .g{background:var(--forest);color:var(--amber)}
 .lang.l5{font-size:1.25rem;transform:translate(-.5rem,-.5rem) rotate(-5deg)}
 @media(prefers-reduced-motion:reduce){.lang{transition:none}}
+
+/* Car rental hero: CatchRide fleet line-up with a gentle entrance, float and sheen */
+.lineup{perspective:1200px}
+.lineup-card{position:relative;overflow:hidden;border-radius:1.5rem;padding:clamp(1rem,.5rem + 2vw,2rem) clamp(.75rem,.25rem + 1.5vw,1.5rem);background:radial-gradient(120% 90% at 50% 100%,#fcefd9 0%,#fff 60%);box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);animation:lineupIn .9s cubic-bezier(.2,.7,.2,1) both}
+.lineup-card::before{content:"";position:absolute;left:12%;right:12%;bottom:8%;height:14%;border-radius:50%;background:rgba(15,34,30,.28);filter:blur(18px);animation:lineupShadow 6s ease-in-out .9s infinite}
+.lineup-img{position:relative;display:block;width:100%;height:auto;animation:lineupFloat 6s ease-in-out .9s infinite}
+.lineup-shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:lineupShine 7s ease-in-out 1.4s infinite}
+@keyframes lineupIn{from{opacity:0;transform:translateY(28px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes lineupFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes lineupShadow{0%,100%{opacity:1;transform:scaleX(1)}50%{opacity:.7;transform:scaleX(.92)}}
+@keyframes lineupShine{0%{transform:translateX(-120%)}30%,100%{transform:translateX(120%)}}
+@media(prefers-reduced-motion:reduce){.lineup-card,.lineup-card::before,.lineup-img,.lineup-shine{animation:none}.lineup-shine{display:none}}
+
+/* Private charter hero: group photo behind a deep forest wash so the text stays crisp */
+.pc-hero-bg{position:absolute;inset:0;background:url(../assets/images/backgrounds/private-charter-group.webp) 70% center/cover no-repeat;transform:scale(1.04);animation:pcZoom 18s ease-out both}
+.pc-hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,34,30,.97) 0%,rgba(15,34,30,.88) 34%,rgba(15,34,30,.45) 62%,rgba(15,34,30,.15) 100%),linear-gradient(0deg,rgba(15,34,30,.85) 0%,rgba(15,34,30,0) 35%)}
+.pc-hero-in{min-height:clamp(30rem,60vh,40rem);display:flex;flex-direction:column;justify-content:center}
+.pc-hero-in>div{max-width:36rem}
+@keyframes pcZoom{from{transform:scale(1.12)}to{transform:scale(1.04)}}
+@media(max-width:767px){.pc-hero-bg{background-position:65% center}.pc-hero-bg::after{background:linear-gradient(0deg,rgba(15,34,30,.97) 0%,rgba(15,34,30,.85) 55%,rgba(15,34,30,.55) 100%)}}
+@media(prefers-reduced-motion:reduce){.pc-hero-bg{animation:none}}
