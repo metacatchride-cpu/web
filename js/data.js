@@ -18,7 +18,7 @@ window.CATCHRIDE={
      "price": "IDR 250,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
-     "img": "assets/images/fleet/honda-brio-satya.webp",
+     "img": "assets/images/fleet/toyota-agya.webp",
      "p10": "IDR 1,000,000"
     },
     {
@@ -36,7 +36,7 @@ window.CATCHRIDE={
      "price": "IDR 325,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Petrol",
-     "img": "assets/images/fleet/toyota-veloz-hybrid.webp",
+     "img": "assets/images/fleet/all-new-xenia.webp",
      "p10": "IDR 1,000,000"
     },
     {
@@ -83,7 +83,7 @@ window.CATCHRIDE={
      "price": "IDR 550,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
-     "img": "assets/images/fleet/honda-hr-v.webp",
+     "img": "assets/images/fleet/hyundai-creta-prime.webp",
      "p10": "IDR 1,000,000"
     },
     {
@@ -92,7 +92,7 @@ window.CATCHRIDE={
      "price": "IDR 550,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Diesel",
-     "img": "assets/images/fleet/mitsubishi-new-xpander.webp",
+     "img": "assets/images/fleet/toyota-innova-reborn-g.webp",
      "p10": "IDR 1,000,000"
     }
    ]
@@ -121,7 +121,7 @@ window.CATCHRIDE={
      "price": "IDR 850,000",
      "per": "calendar day",
      "spec": "7 Seats Captain · Automatic · Hybrid",
-     "img": "assets/images/fleet/toyota-innova-zenix-g.webp",
+     "img": "assets/images/fleet/toyota-innova-zenix-q.webp",
      "p10": "IDR 1,000,000"
     },
     {
@@ -130,7 +130,7 @@ window.CATCHRIDE={
      "price": "IDR 1,000,000",
      "per": "calendar day",
      "spec": "7 Seats · Automatic · Petrol",
-     "img": "assets/images/fleet/mitsubishi-pajero-sport.webp",
+     "img": "assets/images/fleet/toyota-fortuner-gr-sport.webp",
      "p10": "IDR 1,000,000"
     },
     {
@@ -148,7 +148,7 @@ window.CATCHRIDE={
      "price": "IDR 2,000,000*",
      "per": "10 hrs",
      "spec": "7 Seats VIP · Automatic · Petrol",
-     "img": "assets/images/fleet/toyota-innova-zenix-g.webp",
+     "img": "assets/images/fleet/toyota-alphard-facelift.webp",
      "p10": "IDR 1,000,000"
     }
    ]
@@ -168,7 +168,7 @@ window.CATCHRIDE={
      "price": "IDR 1,200,000",
      "per": "10 hrs",
      "spec": "14–15 Seats · Manual · Diesel · Driver included",
-     "img": "assets/images/fleet/toyota-hiace-premio.webp"
+     "img": "assets/images/fleet/toyota-hiace-commuter.webp"
     },
     {
      "id": "toyota-hiace-premio",
