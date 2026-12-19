@@ -332,9 +332,16 @@ window.CATCHRIDE={
   }
  ],
  "reviews": {
-  "_help": "Guest reviews on the About page. Copy each review from Google Maps into items, newest first: name, rating (1-5), date (e.g. 'Nov 2026'), text, and optionally photo (a file in assets/images/reviews/) and trip (e.g. 'Private Charter'). Set googleUrl to your Google Maps listing and writeUrl to its 'write a review' link once you have them. With no items the section stays hidden.",
+  "_help": "Guest reviews on the homepage and About page. Only add real reviews from real guests. Until googleUrl is set they are labelled guest reviews (no Google logo). Copy each review from Google Maps into items, newest first: name, rating (1-5), date (e.g. 'Nov 2026'), text, and optionally photo (a file in assets/images/reviews/) and trip (e.g. 'Private Charter'). Set googleUrl to your Google Maps listing and writeUrl to its 'write a review' link once you have them. With no items the section stays hidden.",
   "googleUrl": "",
   "writeUrl": "",
-  "items": []
+  "items": [
+   {
+    "name": "Glenn",
+    "rating": 5,
+    "date": "Dec 2026",
+    "text": "What a service they had, clean car and reliable service. Very good!!"
+   }
+  ]
  }
 };
