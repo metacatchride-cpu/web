@@ -84,3 +84,37 @@ dialog::backdrop{background:rgba(15,34,30,.75)}
 
 /* Private charter hero: group photo handled like the home hero (cover, centred, forest wash from the left) */
 .pc-bg{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(15,34,30,.88) 0%,rgba(15,34,30,.6) 55%,rgba(15,34,30,.3) 100%),url(../assets/images/backgrounds/private-charter-group.webp) center/cover no-repeat}
+
+/* Guest reviews (data in data.js -> reviews). Compact so the same block fits the About page and the homepage. */
+.rv-sec{padding-block:clamp(2.75rem,1.75rem + 3vw,4.5rem)}
+.rv-track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.25rem 0 .5rem;scrollbar-width:none;outline:none}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 min(78%,17rem);scroll-snap-align:start;display:flex;flex-direction:column;border-radius:1.25rem;overflow:hidden;background:#fffaf1;color:#17312c;box-shadow:0 20px 40px -24px rgba(0,0,0,.6);transition:transform .35s ease}
+.rv-card:hover{transform:translateY(-4px)}
+.rv-photo{position:relative;aspect-ratio:16/10;overflow:hidden}
+.rv-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.rv-card:hover .rv-photo img{transform:scale(1.05)}
+.rv-photo::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(0deg,rgba(15,34,30,.55),transparent)}
+.rv-tag{position:absolute;z-index:1;left:.75rem;bottom:.75rem;font-size:.7rem;font-weight:700;padding:.25rem .6rem;border-radius:999px;background:rgba(255,255,255,.92);color:#17312c}
+.rv-body{position:relative;display:flex;flex-direction:column;flex:1;padding:1rem 1.1rem}
+.rv-card:not(.has-photo) .rv-body::before{content:"\201C";position:absolute;right:1rem;top:-.1rem;font:500 4.5rem/1 Fraunces,Georgia,serif;color:#ec9a31;opacity:.25}
+.rv-stars{display:inline-flex;gap:.1rem}
+.rv-stars svg{width:.9rem;height:.9rem;fill:rgba(23,49,44,.15)}
+.rv-stars .on svg{fill:#ec9a31}
+.rv-score .rv-stars svg{fill:rgba(255,255,255,.2)}.rv-score .rv-stars .on svg{fill:#ec9a31}
+.rv-text{margin-top:.6rem;flex:1;font-size:.92rem;line-height:1.55;color:rgba(23,49,44,.85);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.rv-card:not(.has-photo) .rv-text{font:italic 500 1.05rem/1.5 Fraunces,Georgia,serif;-webkit-line-clamp:8}
+.rv-who{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;padding-top:.75rem;border-top:1px solid rgba(23,49,44,.1);font-size:.9rem}
+.rv-who>span:nth-child(2){flex:1;min-width:0;line-height:1.2}
+.rv-av{width:2rem;height:2rem;flex:none;border-radius:999px;display:grid;place-items:center;font-size:.85rem;font-weight:800;background:#17312c;color:#ec9a31}
+.rv-g{width:1rem;height:1rem;display:inline-block;vertical-align:-.18em;flex:none}
+.rv-score{display:inline-flex;align-items:center;gap:.6rem;font-size:.85rem;color:rgba(255,255,255,.7)}
+.rv-num{font-size:1.5rem;font-weight:800;line-height:1;color:#fff}
+.rv-btn{width:2.5rem;height:2.5rem;border-radius:999px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.3);transition:background .2s,color .2s,opacity .2s}
+.rv-btn:hover:not(:disabled){background:#ec9a31;border-color:#ec9a31;color:#17312c}
+.rv-btn:disabled{opacity:.3;cursor:default}
+.rv-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;padding:.55rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);white-space:nowrap;transition:background .2s,color .2s}
+.rv-link:hover{background:#fff;color:#17312c}
+.rv-link.pri{background:#ec9a31;border-color:#ec9a31;color:#17312c}.rv-link.pri:hover{background:#fff;border-color:#fff}
+@media(min-width:1024px){.rv-card{flex-basis:calc((100% - 3rem)/4)}}
+@media(prefers-reduced-motion:reduce){.rv-card,.rv-photo img{transition:none}.rv-card:hover{transform:none}.rv-card:hover .rv-photo img{transform:none}}
