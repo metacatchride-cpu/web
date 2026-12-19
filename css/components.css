@@ -117,4 +117,13 @@ dialog::backdrop{background:rgba(15,34,30,.75)}
 .rv-link:hover{background:#fff;color:#17312c}
 .rv-link.pri{background:#ec9a31;border-color:#ec9a31;color:#17312c}.rv-link.pri:hover{background:#fff;border-color:#fff}
 @media(min-width:1024px){.rv-card{flex-basis:calc((100% - 3rem)/4)}}
+/* With only one or two reviews, give them room instead of one small card in an empty row */
+.rv-one .rv-card{flex-basis:100%;max-width:52rem}
+.rv-one .rv-card:not(.has-photo) .rv-body{padding:clamp(1.5rem,1rem + 2vw,2.5rem)}
+.rv-one .rv-card:not(.has-photo) .rv-body::before{font-size:9rem;right:2rem}
+.rv-one .rv-card:not(.has-photo) .rv-text{font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);line-height:1.4;margin-top:1rem}
+.rv-one .rv-stars svg{width:1.15rem;height:1.15rem}
+.rv-one .rv-card.has-photo{flex-direction:row}.rv-one .rv-card.has-photo .rv-photo{flex:0 0 45%;aspect-ratio:auto}
+@media(max-width:639px){.rv-one .rv-card.has-photo{flex-direction:column}.rv-one .rv-card.has-photo .rv-photo{aspect-ratio:16/10}}
+@media(min-width:768px){.rv-two .rv-card{flex-basis:calc((100% - 1rem)/2)}.rv-two .rv-card:not(.has-photo) .rv-text{font-size:1.3rem}}
 @media(prefers-reduced-motion:reduce){.rv-card,.rv-photo img{transition:none}.rv-card:hover{transform:none}.rv-card:hover .rv-photo img{transform:none}}
