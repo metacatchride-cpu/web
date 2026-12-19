@@ -1,4 +1,4 @@
-/* Business data (fleet, prices, destinations). Edit prices here. The "p10" field is the "price / 10h include driver + gas" shown on every car rental card and in the details pop-up, so changing it here updates both. Fleet photos live in assets/images/fleet/ (file name = the "img" path below). */
+/* Business data (fleet, prices, destinations). Edit prices here. The "p10" field is the "price / 10h include driver + gas" shown on every car rental card and in the details pop-up, so changing it here updates both. "p6" is the 6-hour (half day) price with driver + gas. "driverOnly": true means the car is never rented as self drive; the booking form switches to With driver. Fleet photos live in assets/images/fleet/ (file name = the "img" path below). */
 window.CATCHRIDE={
  "waNumber": "6281586187875",
  "helloMsg": "Hello CatchRide, I'd like to book a vehicle in Bali. Please share availability and rates.",
@@ -9,53 +9,58 @@ window.CATCHRIDE={
    "icon": "car",
    "svc": "Car Rental",
    "d": "Nimble hatchbacks and practical MPVs for getting around Canggu, Seminyak and beyond.",
-   "p": "IDR 250,000",
+   "p": "IDR 300,000",
    "per": "24 hrs",
    "units": [
     {
      "id": "toyota-agya-21-24",
      "n": "Toyota Agya 21'-24'",
-     "price": "IDR 250,000",
+     "price": "IDR 300,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/toyota-agya.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 600,000",
+     "p6": "IDR 425,000"
     },
     {
      "id": "honda-brio-satya-21-26",
      "n": "Honda Brio Satya 21'-26'",
-     "price": "IDR 275,000",
+     "price": "IDR 325,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/honda-brio-satya.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 650,000",
+     "p6": "IDR 450,000"
     },
     {
      "id": "all-new-xenia-22-25",
      "n": "All New Xenia 22'-25'",
-     "price": "IDR 325,000",
+     "price": "IDR 350,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/all-new-xenia.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 650,000",
+     "p6": "IDR 450,000"
     },
     {
      "id": "toyota-veloz-hybrid-26",
      "n": "Toyota Veloz Hybrid 26'",
-     "price": "IDR 375,000",
+     "price": "IDR 475,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Hybrid",
      "img": "assets/images/fleet/toyota-veloz-hybrid.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 850,000",
+     "p6": "IDR 600,000"
     },
     {
      "id": "mitsubishi-new-xpander",
      "n": "Mitsubishi New Xpander",
-     "price": "IDR 400,000",
+     "price": "IDR 375,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/mitsubishi-new-xpander.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 750,000",
+     "p6": "IDR 525,000"
     }
    ]
   },
@@ -71,29 +76,32 @@ window.CATCHRIDE={
     {
      "id": "honda-hr-v-21",
      "n": "Honda HR-V 21'",
-     "price": "IDR 500,000",
+     "price": "IDR 650,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/honda-hr-v.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 950,000",
+     "p6": "IDR 675,000"
     },
     {
      "id": "hyundai-creta-prime-22",
      "n": "Hyundai Creta Prime 22'",
-     "price": "IDR 550,000",
+     "price": "IDR 650,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/hyundai-creta-prime.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 950,000",
+     "p6": "IDR 675,000"
     },
     {
      "id": "toyota-innova-reborn-g",
      "n": "Toyota Innova Reborn G",
-     "price": "IDR 550,000",
+     "price": "IDR 500,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Diesel",
      "img": "assets/images/fleet/toyota-innova-reborn-g.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 900,000",
+     "p6": "IDR 625,000"
     }
    ]
   },
@@ -113,43 +121,48 @@ window.CATCHRIDE={
      "per": "calendar day",
      "spec": "7 Seats · Automatic · Hybrid",
      "img": "assets/images/fleet/toyota-innova-zenix-g.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 1,200,000",
+     "p6": "IDR 850,000"
     },
     {
      "id": "toyota-innova-zenix-q",
      "n": "Toyota Innova Zenix Q",
-     "price": "IDR 850,000",
+     "price": "IDR 1,000,000",
      "per": "calendar day",
      "spec": "7 Seats Captain · Automatic · Hybrid",
      "img": "assets/images/fleet/toyota-innova-zenix-q.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 1,500,000",
+     "p6": "IDR 1,050,000"
     },
     {
      "id": "toyota-fortuner-gr-sport-22-24",
      "n": "Toyota Fortuner GR Sport 22'-24'",
-     "price": "IDR 1,000,000",
+     "price": "IDR 1,100,000",
      "per": "calendar day",
      "spec": "7 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/toyota-fortuner-gr-sport.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 1,700,000",
+     "p6": "IDR 1,200,000"
     },
     {
      "id": "mitsubishi-pajero-sport-22-23",
      "n": "Mitsubishi Pajero Sport 22'-23'",
-     "price": "IDR 1,000,000",
+     "price": "IDR 1,100,000",
      "per": "calendar day",
      "spec": "7 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/mitsubishi-pajero-sport.webp",
-     "p10": "IDR 1,000,000"
+     "p10": "IDR 1,700,000",
+     "p6": "IDR 1,200,000"
     },
     {
      "id": "toyota-alphard-facelift-23",
      "n": "Toyota Alphard Facelift 23'",
-     "price": "IDR 2,000,000*",
-     "per": "10 hrs",
-     "spec": "7 Seats VIP · Automatic · Petrol",
+     "price": "IDR 2,800,000",
+     "per": "10h include driver + gas",
+     "spec": "7 Seats VIP · Automatic · Petrol · Driver included",
      "img": "assets/images/fleet/toyota-alphard-facelift.webp",
-     "p10": "IDR 1,000,000"
+     "p6": "IDR 1,950,000",
+     "driverOnly": true
     }
    ]
   },
@@ -159,24 +172,26 @@ window.CATCHRIDE={
    "icon": "bus",
    "svc": "Private Charter",
    "d": "Driver included. Spacious Hiace vans for big families and groups.",
-   "p": "IDR 1,200,000",
+   "p": "IDR 1,300,000",
    "per": "10 hrs",
    "units": [
     {
      "id": "toyota-hiace-commuter",
      "n": "Toyota Hiace Commuter",
-     "price": "IDR 1,200,000",
+     "price": "IDR 1,300,000",
      "per": "10 hrs",
      "spec": "14–15 Seats · Manual · Diesel · Driver included",
-     "img": "assets/images/fleet/toyota-hiace-commuter.webp"
+     "img": "assets/images/fleet/toyota-hiace-commuter.webp",
+     "p6": "IDR 900,000"
     },
     {
      "id": "toyota-hiace-premio",
      "n": "Toyota Hiace Premio",
-     "price": "IDR 1,500,000",
+     "price": "IDR 1,700,000",
      "per": "10 hrs",
      "spec": "12–14 Seats · Manual · Diesel · Driver included",
-     "img": "assets/images/fleet/toyota-hiace-premio.webp"
+     "img": "assets/images/fleet/toyota-hiace-premio.webp",
+     "p6": "IDR 1,200,000"
     }
    ]
   }

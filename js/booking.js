@@ -11,6 +11,12 @@
     'Private Charter':'A Hiace van and driver for groups, ready at your pick-up point. For a smaller car with a driver, choose Car Rental.',
     'Private Tour':'A tour shaped around your interests, with a guide who speaks your language.'};
   var pref='';
+  // Cars rented with a driver only (data.js driverOnly): lock the Driver Option to With driver.
+  var DRV={};(C.fleet||[]).forEach(function(c){c.units.forEach(function(u){if(u.driverOnly)DRV[u.n]=1})});
+  function syncDriver(){var f=$('sFleet'),d=$('sDriver');if(!f||!d)return;var lock=!!DRV[f.value];
+    for(var i=0;i<d.options.length;i++){if(/without/i.test(d.options[i].text))d.options[i].disabled=lock}
+    if(lock)d.value='With driver'}
+  if($('sFleet'))$('sFleet').addEventListener('change',syncDriver);
 
   function pad(n){return n<10?'0'+n:''+n}
   var now=new Date(),today=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
@@ -41,7 +47,7 @@
     if(SERVICES.indexOf(svc)<0)return;
     $('svc').value=svc;setSvc();pref='';
     if(!unit)return;
-    if(svc==='Car Rental'){$('sFleet').value=unit}
+    if(svc==='Car Rental'){$('sFleet').value=unit;syncDriver()}
     else if(svc==='Private Charter'){var d=$('dVeh');d.value=unit;if(d.value!==unit){d.value='';pref=unit}}
   }
   window.CRBooking={pick:pick,setPref:function(v){pref=v},scrollToForm:function(){
