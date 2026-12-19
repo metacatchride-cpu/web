@@ -1,6 +1,7 @@
 /* Guest reviews. Reviews live in data.js (CATCHRIDE.reviews.items). Any section with data-reviews is filled in;
    with no reviews it stays hidden. To show reviews on another page, copy the #reviews section from about/index.html
-   and add <script src=".../js/reviews.js"></script> after data.js. Optional data-max="6" limits how many cards show. */
+   and add <script src=".../js/reviews.js"></script> after data.js. Optional data-max="6" limits how many cards show.
+   Elements with data-hide-when-reviews (the homepage's "Why CatchRide?") are hidden once reviews exist. */
 (function(){
   if(!window.CATCHRIDE)return;
   var R=CATCHRIDE.reviews||{},all=(R.items||[]).filter(function(r){return r&&r.text}),base=document.body.dataset.base||'';
@@ -30,5 +31,6 @@
     prev.addEventListener('click',function(){step(-1)});next.addEventListener('click',function(){step(1)});
     track.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
   });
+  document.querySelectorAll('[data-hide-when-reviews]').forEach(function(e){e.hidden=true});
   if(window.crIcons)crIcons();
 })();
