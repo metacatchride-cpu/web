@@ -84,3 +84,36 @@ dialog::backdrop{background:rgba(15,34,30,.75)}
 
 /* Private charter hero: group photo handled like the home hero (cover, centred, forest wash from the left) */
 .pc-bg{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(15,34,30,.88) 0%,rgba(15,34,30,.6) 55%,rgba(15,34,30,.3) 100%),url(../assets/images/backgrounds/private-charter-group.webp) center/cover no-repeat}
+
+/* About page: guest reviews (data in data.js -> reviews) */
+.rv-track{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.5rem;scrollbar-width:none;outline:none}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 min(86%,22rem);scroll-snap-align:start;display:flex;flex-direction:column;border-radius:1.75rem;overflow:hidden;background:#fffaf1;color:var(--forest,#17312c);box-shadow:0 30px 60px -30px rgba(0,0,0,.6);transition:transform .35s ease}
+.rv-card:hover{transform:translateY(-6px)}
+.rv-photo{position:relative;aspect-ratio:4/3;overflow:hidden}
+.rv-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.rv-card:hover .rv-photo img{transform:scale(1.05)}
+.rv-photo::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(0deg,rgba(15,34,30,.55),transparent)}
+.rv-tag{position:absolute;z-index:1;left:1rem;bottom:1rem;font-size:.75rem;font-weight:700;padding:.35rem .75rem;border-radius:999px;background:rgba(255,255,255,.92);color:#17312c}
+.rv-body{position:relative;display:flex;flex-direction:column;flex:1;padding:1.5rem 1.5rem 1.25rem}
+.rv-card:not(.has-photo) .rv-body::before{content:"\201C";position:absolute;right:1.25rem;top:-.25rem;font:500 6rem/1 Fraunces,Georgia,serif;color:#ec9a31;opacity:.25}
+.rv-stars{display:inline-flex;gap:.15rem}
+.rv-stars svg{width:1.05rem;height:1.05rem;fill:rgba(23,49,44,.15)}
+.rv-stars .on svg{fill:#ec9a31}
+.rv-score .rv-stars svg{fill:rgba(255,255,255,.2)}.rv-score .rv-stars .on svg{fill:#ec9a31}
+.rv-text{margin-top:.9rem;flex:1;font-size:1.02rem;line-height:1.6;color:rgba(23,49,44,.85);display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
+.rv-card:not(.has-photo) .rv-text{font:italic 500 1.2rem/1.55 Fraunces,Georgia,serif;-webkit-line-clamp:10}
+.rv-who{display:flex;align-items:center;gap:.75rem;margin-top:1.25rem;padding-top:1rem;border-top:1px solid rgba(23,49,44,.1)}
+.rv-who>span:nth-child(2){flex:1;line-height:1.2}
+.rv-av{width:2.5rem;height:2.5rem;border-radius:999px;display:grid;place-items:center;font-weight:800;background:#17312c;color:#ec9a31}
+.rv-g{width:1.15rem;height:1.15rem;display:inline-block;vertical-align:-.2em}
+.rv-score{display:flex;align-items:center;gap:1rem;padding:1rem 1.5rem;border-radius:1.25rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.rv-num{font-size:3rem;font-weight:800;line-height:1}
+.rv-btn{width:3rem;height:3rem;border-radius:999px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.3);transition:background .2s,color .2s,opacity .2s}
+.rv-btn:hover:not(:disabled){background:#ec9a31;border-color:#ec9a31;color:#17312c}
+.rv-btn:disabled{opacity:.3;cursor:default}
+.rv-invite{position:relative;width:100%;padding:clamp(2rem,1rem + 4vw,3.5rem);border-radius:1.75rem;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.02))}
+.rv-quote{position:absolute;right:2rem;top:-1rem;font:500 10rem/1 Fraunces,Georgia,serif;color:#ec9a31;opacity:.18}
+.rv-empty .rv-nav{display:none}
+@media(min-width:1024px){.rv-card{flex-basis:calc((100% - 2.5rem)/3)}}
+@media(prefers-reduced-motion:reduce){.rv-card,.rv-photo img{transition:none}.rv-card:hover{transform:none}.rv-card:hover .rv-photo img{transform:none}}
