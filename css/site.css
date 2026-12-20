@@ -382,8 +382,8 @@ textarea.fld{resize:vertical;min-height:6rem}
 /* Phones: compact side-by-side car cards (photo left, details right) */
 @media(max-width:39.99rem){
   .card-grid:not(.van-grid){gap:.75rem}
-  .card-grid:not(.van-grid) .card{display:grid;grid-template-columns:7.25rem minmax(0,1fr)}
-  .card-grid:not(.van-grid) .card-img{aspect-ratio:auto;height:100%;padding:.5rem}
+  .card-grid:not(.van-grid) .card{display:grid;grid-template-columns:8.25rem minmax(0,1fr)}
+  .card-grid:not(.van-grid) .card-img{aspect-ratio:4/3;align-self:start;margin:.75rem 0 .75rem .75rem;border-radius:.6rem;padding:.25rem}
   .card-grid:not(.van-grid) .card-img img{width:100%}
   .card-grid:not(.van-grid) .card-tag{display:none}
   .card-grid:not(.van-grid) .card-body{padding:.85rem .9rem .95rem;gap:.2rem}
