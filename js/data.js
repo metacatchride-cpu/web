@@ -35,12 +35,12 @@ window.CATCHRIDE={
     {
      "id": "all-new-xenia-22-25",
      "n": "All New Xenia",
-     "price": "IDR 350,000",
+     "price": "IDR 375,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/all-new-xenia.webp",
-     "p10": "IDR 650,000",
-     "p6": "IDR 450,000"
+     "p10": "IDR 750,000",
+     "p6": "IDR 525,000"
     },
     {
      "id": "toyota-veloz-hybrid-26",
@@ -76,22 +76,22 @@ window.CATCHRIDE={
     {
      "id": "honda-hr-v-21",
      "n": "Honda HR-V",
-     "price": "IDR 650,000",
+     "price": "IDR 550,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/honda-hr-v.webp",
-     "p10": "IDR 950,000",
-     "p6": "IDR 675,000"
+     "p10": "IDR 900,000",
+     "p6": "IDR 625,000"
     },
     {
      "id": "hyundai-creta-prime-22",
      "n": "Hyundai Creta Prime",
-     "price": "IDR 650,000",
+     "price": "IDR 550,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/hyundai-creta-prime.webp",
-     "p10": "IDR 950,000",
-     "p6": "IDR 675,000"
+     "p10": "IDR 900,000",
+     "p6": "IDR 625,000"
     },
     {
      "id": "toyota-innova-reborn-g",
