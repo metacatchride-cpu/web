@@ -53,7 +53,7 @@
 
 <main id="main">
 <section class="page-hero">
-  <img src="../assets/images/destinations/mountains.jpg" alt="Mount Batur above the clouds at sunrise" fetchpriority="high"/>
+  <picture><source media="(max-width: 40rem)" srcset="../assets/images/hero/mountains-p.webp"/><img src="../assets/images/hero/mountains-1175.webp" srcset="../assets/images/hero/mountains-800.webp 800w, ../assets/images/hero/mountains-1175.webp 1175w" sizes="100vw" alt="Mount Batur above the clouds at sunrise" fetchpriority="high" width="1175" height="783"/></picture>
   <div class="page-hero-copy">
     <h1>Transport that makes Bali feel easy from the first hour.</h1>
     <p class="lede">CatchRide is a Bali car rental, private transportation and travel arrangement service for visitors who want reliable, convenient transport.</p>
@@ -61,11 +61,9 @@
   </div>
 </section>
 
-<section class="quote" id="reviews" aria-labelledby="rvT" hidden>
-  <div class="wrap">
-    <h2 class="sr-only" id="rvT">Stories from the road</h2>
-    <div class="quote-list" data-quotes></div>
-  </div>
+<section class="reviews-sec" id="reviews" aria-labelledby="rvT" hidden>
+  <div class="wrap"><h2 class="bar-title bar-title-sm" id="rvT">What guests say</h2></div>
+  <div class="wrap"><div class="quote-rail" data-quotes></div></div>
 </section>
 
 <section class="sec sec-jungle" aria-labelledby="approachT">

@@ -53,57 +53,29 @@
 
 <main id="main">
 
-<!-- Hero: full-bleed fading carousel, one slide per service -->
-<section class="hero" aria-roledescription="carousel" aria-label="CatchRide services" data-fade>
-  <div class="hero-track">
-    <article class="slide is-on" aria-roledescription="slide" aria-label="1 of 4">
-      <img src="assets/images/hero/bali-rice-terrace.jpg" alt="Rice terraces in central Bali" fetchpriority="high"/>
-      <div class="slide-copy">
-        <h2>Car rental, with or without a driver</h2>
-        <p>City cars from IDR 300,000 a day. Add a driver and fuel for 10 hours from IDR 600,000.</p>
-        <a class="pill pill-line" href="car-rental/">See the fleet</a>
-      </div>
-    </article>
-    <article class="slide" aria-roledescription="slide" aria-label="2 of 4">
-      <img src="assets/images/backgrounds/booking-bali-sunset.jpg" alt="Sunset over a Bali beach" loading="lazy"/>
-      <div class="slide-copy">
-        <h2>Airport transfer, the moment you land</h2>
-        <p>Your driver meets you at arrivals at Ngurah Rai. The price is confirmed on WhatsApp before you fly.</p>
-        <a class="pill pill-line" href="airport-transfer/">Book a transfer</a>
-      </div>
-    </article>
-    <article class="slide" aria-roledescription="slide" aria-label="3 of 4">
-      <img src="assets/images/backgrounds/private-charter-group.webp" alt="A group loading into a Toyota Hiace beside rice fields" loading="lazy"/>
-      <div class="slide-copy">
-        <h2>Private charter for groups</h2>
-        <p>A Hiace van and driver for 12 to 15 people, from IDR 1,300,000 for 10 hours.</p>
-        <a class="pill pill-line" href="private-charter/">See the vans</a>
-      </div>
-    </article>
-    <article class="slide" aria-roledescription="slide" aria-label="4 of 4">
-      <img src="assets/images/destinations/beaches.jpg" alt="Limestone cliffs above a beach in south Bali" loading="lazy"/>
-      <div class="slide-copy">
-        <h2>Tours shaped around you</h2>
-        <p>Pick the places, and we plan the route with a guide who speaks your language.</p>
-        <a class="pill pill-line" href="tours/">Plan your trip</a>
-      </div>
-    </article>
-  </div>
-  <button class="round prev" type="button" aria-label="Previous slide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-  <button class="round next" type="button" aria-label="Next slide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-  <div class="dots" role="tablist" aria-label="Choose a slide"></div>
-</section>
-
-<!-- Statement -->
-<section class="statement">
-  <div class="wrap">
-    <h1>Land in Bali.<br/>We'll take it<br/>from here.</h1>
-    <p>CatchRide is car rental, airport transfers, group charters and trip planning across Bali. Clean cars, clear rates, and a team on WhatsApp around the clock.</p>
+<!-- Hero: the offer first, every service one tap away -->
+<section class="home-hero" aria-labelledby="heroT">
+  <picture>
+    <source media="(max-width: 40rem)" srcset="assets/images/hero/charter-p.webp"/>
+    <img src="assets/images/hero/charter-1344.webp" srcset="assets/images/hero/charter-800.webp 800w, assets/images/hero/charter-1344.webp 1344w" sizes="100vw" alt="A group loading into a Toyota Hiace beside rice fields in Bali" fetchpriority="high" width="1344" height="756"/>
+  </picture>
+  <div class="wrap home-hero-in">
+    <div class="home-hero-copy">
+      <h1 id="heroT">Land in Bali.<br/>We'll take it from&nbsp;here.</h1>
+      <p class="lede">Car rental with or without a driver, airport transfers, group charters and trip planning across Bali. Open 24 hours, every day.</p>
+      <div class="actions actions-start"><a class="pill pill-amber" href="#book">Book a ride</a><a class="pill pill-line" data-wa href="https://wa.me/6285186187875">Chat on WhatsApp</a></div>
+    </div>
+    <nav class="svc-row" aria-label="Services">
+      <a href="car-rental/"><b>Car rental</b><span>Self drive or with a driver, from IDR 300,000 a day</span></a>
+      <a href="airport-transfer/"><b>Airport transfer</b><span>Met at arrivals, price confirmed before you fly</span></a>
+      <a href="private-charter/"><b>Private charter</b><span>Hiace vans for groups, from IDR 1,300,000</span></a>
+      <a href="tours/"><b>Tours</b><span>Plan your days with a guide in 5 languages</span></a>
+    </nav>
   </div>
 </section>
 
 <!-- Fleet: swipeable cards that peek past the edge -->
-<section class="rail-sec" aria-labelledby="fleetT">
+<section class="rail-sec sec-stone" aria-labelledby="fleetT">
   <div class="wrap rail-head">
     <h2 class="bar-title" id="fleetT">The fleet</h2>
     <div class="rail-nav">
@@ -113,6 +85,22 @@
     </div>
   </div>
   <ul class="rail" id="fleet" role="list" tabindex="0" aria-label="Fleet, scroll sideways for more"></ul>
+</section>
+
+<!-- Explore: square grid with hairline gaps -->
+<section class="grid-sec" aria-labelledby="exT">
+  <div class="wrap rail-head">
+    <h2 class="bar-title" id="exT">Explore Bali</h2>
+    <a class="textlink" href="tours/">Plan your trip</a>
+  </div>
+  <div class="sq-grid">
+    <a class="sq" href="tours/#c-beaches"><img src="assets/images/destinations/beaches-640.webp" srcset="assets/images/destinations/beaches-640.webp 640w, assets/images/destinations/beaches-1000.webp 1000w" sizes="(min-width: 48rem) 50vw, 75vw" alt="" loading="lazy" decoding="async" width="640" height="427"/><span><b>Beaches</b>Pandawa, Melasti, Padang Padang</span></a>
+    <a class="sq" href="tours/#c-mountains"><img src="assets/images/destinations/mountains-640.webp" srcset="assets/images/destinations/mountains-640.webp 640w, assets/images/destinations/mountains-1000.webp 1000w" sizes="(min-width: 48rem) 50vw, 75vw" alt="" loading="lazy" decoding="async" width="640" height="427"/><span><b>Mountains &amp; Highlands</b>Mount Batur, Jatiluwih</span></a>
+    <a class="sq" href="tours/#c-activities"><img src="assets/images/destinations/activities-640.webp" srcset="assets/images/destinations/activities-640.webp 640w, assets/images/destinations/activities-735.webp 735w" sizes="(min-width: 48rem) 50vw, 75vw" alt="" loading="lazy" decoding="async" width="640" height="427"/><span><b>Activities</b>Rafting, ATVs, Kecak at Uluwatu</span></a>
+    <a class="sq" href="tours/#c-urban"><img src="assets/images/destinations/urban-640.webp" srcset="assets/images/destinations/urban-640.webp 640w, assets/images/destinations/urban-1000.webp 1000w" sizes="(min-width: 48rem) 50vw, 75vw" alt="" loading="lazy" decoding="async" width="640" height="427"/><span><b>Urban Lifestyle</b>Canggu, Seminyak, Ubud</span></a>
+    <a class="sq" href="tours/#c-urban"><img src="assets/images/destinations/urban-alt-640.webp" srcset="assets/images/destinations/urban-alt-640.webp 640w, assets/images/destinations/urban-alt-1000.webp 1000w" sizes="(min-width: 48rem) 50vw, 75vw" alt="" loading="lazy" decoding="async" width="640" height="427"/><span><b>Sunsets</b>Beach clubs on the west coast</span></a>
+    <a class="sq sq-text" href="tours/"><span><b>Guides in 5 languages</b>English, Français, 한국어, 中文, 日本語</span><span class="pill pill-line">Plan your trip</span></a>
+  </div>
 </section>
 
 <!-- Running text -->
@@ -131,28 +119,10 @@
   </div>
 </section>
 
-<!-- Explore: square grid with hairline gaps -->
-<section class="grid-sec" aria-labelledby="exT">
-  <div class="wrap rail-head">
-    <h2 class="bar-title" id="exT">Explore Bali</h2>
-    <a class="textlink" href="tours/">Plan your trip</a>
-  </div>
-  <div class="sq-grid">
-    <a class="sq" href="tours/#c-beaches"><img src="assets/images/destinations/beaches.jpg" alt="" loading="lazy"/><span><b>Beaches</b>Pandawa, Melasti, Padang Padang</span></a>
-    <a class="sq" href="tours/#c-mountains"><img src="assets/images/destinations/mountains.jpg" alt="" loading="lazy"/><span><b>Mountains &amp; Highlands</b>Mount Batur, Jatiluwih</span></a>
-    <a class="sq" href="tours/#c-activities"><img src="assets/images/destinations/activities.jpg" alt="" loading="lazy"/><span><b>Activities</b>Rafting, ATVs, Kecak at Uluwatu</span></a>
-    <a class="sq" href="tours/#c-urban"><img src="assets/images/destinations/urban.jpg" alt="" loading="lazy"/><span><b>Urban Lifestyle</b>Canggu, Seminyak, Ubud</span></a>
-    <a class="sq" href="tours/#c-urban"><img src="assets/images/destinations/urban-alt.jpg" alt="" loading="lazy"/><span><b>Sunsets</b>Beach clubs on the west coast</span></a>
-    <a class="sq sq-text" href="tours/"><span><b>Guides in 5 languages</b>English, Français, 한국어, 中文, 日本語</span><span class="pill pill-line">Plan your trip</span></a>
-  </div>
-</section>
-
 <!-- Reviews (from js/data.js; hidden when there are none) -->
-<section class="quote" id="reviews" aria-labelledby="rvT" hidden>
-  <div class="wrap">
-    <h2 class="sr-only" id="rvT">Guest reviews</h2>
-    <div class="quote-list" data-quotes></div>
-  </div>
+<section class="reviews-sec" id="reviews" aria-labelledby="rvT" hidden>
+  <div class="wrap"><h2 class="bar-title bar-title-sm" id="rvT">What guests say</h2></div>
+  <div class="wrap"><div class="quote-rail" data-quotes></div></div>
 </section>
 
 <!-- Booking enquiry -->
