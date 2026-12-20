@@ -1,5 +1,5 @@
-/* CatchRide homepage: menu, hero crossfade (5 s autoplay), fleet cards from data.js that swipe or drag,
-   running text and guest reviews. main.js handles WhatsApp links, the year and UTM carry-over;
+/* CatchRide site script (every page): menu, hero crossfade (5 s autoplay), homepage fleet cards from data.js
+   that swipe or drag, running text (items from data-items) and guest reviews. main.js handles WhatsApp links, the year and UTM carry-over;
    booking.js runs the enquiry form. */
 (function(){
   var C=window.CATCHRIDE||{};
@@ -73,7 +73,7 @@
 
   // Running text: two identical runs so the loop is seamless.
   var t=document.querySelector('.ticker-track');
-  if(t){var items=['Open 24 hours','Pick-up anywhere in Bali','Airport transfers','Self drive or with a driver','Hiace charters for groups','Guides in 5 languages'];
+  if(t){var items=t.dataset.items?t.dataset.items.split('|'):['Open 24 hours','Pick-up anywhere in Bali','Airport transfers','Self drive or with a driver','Hiace charters for groups','Guides in 5 languages'];
     var run='<span>'+items.map(function(x){return x+'<i></i>'}).join('')+'</span>';t.innerHTML=run+run}
 
   // "Book this car" fills in the enquiry form below and moves to it.
