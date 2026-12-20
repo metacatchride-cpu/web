@@ -47,7 +47,7 @@
     if(SERVICES.indexOf(svc)<0)return;
     $('svc').value=svc;setSvc();pref='';
     if(!unit)return;
-    if(svc==='Car Rental'){$('sFleet').value=unit;syncDriver()}
+    if(svc==='Car Rental'){var sf=$('sFleet');sf.value=unit;if(sf.value!==unit)sf.value=unit.replace(/\s+\d{2}'(-\d{2}')?$/,''); /* old links may still carry a model year */syncDriver()}
     else if(svc==='Private Charter'){var d=$('dVeh');d.value=unit;if(d.value!==unit){d.value='';pref=unit}}
   }
   window.CRBooking={pick:pick,setPref:function(v){pref=v},scrollToForm:function(){

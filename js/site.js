@@ -15,24 +15,40 @@
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){set(false);mb.focus()}});
     matchMedia('(min-width:64rem)').addEventListener('change',function(m){if(m.matches)set(false)})}
 
-  // Fleet cards from data.js, so prices stay in one place.
+  // Fleet cards from data.js, so prices stay in one place. Same layout as the car rental cards:
+  // name, category, badge (Hybrid / Driver included), spec chips, cut-out car, price, with-driver line.
   var rail=document.getElementById('fleet');
   if(rail&&C.fleet){
+    var I={seat:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5"/></svg>',
+      gear:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M12 5v14M18 5v7M6 12h12"/></svg>',
+      fuel:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V6a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v14M3 20h11M13 9h2a2 2 0 0 1 2 2v4.5a1.5 1.5 0 0 0 3 0V8.5L17 6M7 9h3"/></svg>',
+      bolt:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 13.5h6l-1 7.5 8-10.5h-6z"/></svg>',
+      wheel:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 14v6M10.2 11 4.5 9.5M13.8 11l5.7-1.5"/></svg>'};
     rail.innerHTML=C.fleet.map(function(cat){return cat.units.map(function(u){
-      var spec=u.spec.split(' · ').slice(0,2).join(', ');
+      var chips='',badge='';
+      u.spec.split(' · ').forEach(function(p){
+        if(/Seats/.test(p))chips+='<li>'+I.seat+esc(p)+'</li>';
+        else if(p==='Automatic'||p==='Manual')chips+='<li>'+I.gear+esc(p)+'</li>';
+        else if(p==='Petrol'||p==='Diesel')chips+='<li>'+I.fuel+esc(p)+'</li>';
+        else if(p==='Hybrid')badge=I.bolt+'Hybrid';
+        else if(p==='Driver included'&&!badge)badge=I.wheel+'Driver included';
+      });
+      if(!badge&&(u.driverOnly||cat.svc==='Private Charter'))badge=I.wheel+'Driver included';
+      var base=u.img.split('/').pop().replace('.webp','');
       var per=u.per.indexOf('10h')===0?'10 hours, driver and fuel':u.per;
-      var drv=u.p10?'<p class="card-d">With driver and fuel: '+esc(u.p10)+' for 10 hours</p>':(cat.svc==='Private Charter'||u.driverOnly?'<p class="card-d">Driver included</p>':'');
-      return '<li class="card"><div class="card-img"><span class="card-tag">'+esc(cat.t)+'</span><img src="'+esc(u.img)+'" alt="'+esc(u.n)+'" loading="lazy" width="800" height="500"></div>'+
-        '<div class="card-body"><h3 class="card-t">'+esc(u.n)+'</h3><p class="card-s">'+esc(spec)+'</p>'+
-        '<p class="card-p"><b>'+esc(u.price)+'</b><span>/ '+esc(per)+'</span></p>'+drv+
-        '<div class="card-act"><button class="pill pill-line" type="button" data-book-svc="'+esc(cat.svc)+'" data-book-unit="'+esc(u.n)+'">Book this car</button></div></div></li>';
+      var drv=u.p10?'<p class="cc-driver">With driver and fuel: <b>'+esc(u.p10)+'</b> for 10 hours</p>':'<p class="cc-driver">Driver included</p>';
+      return '<li class="car-card"><div class="cc-head"><h3 class="cc-name">'+esc(u.n)+'</h3><p class="cc-cat">'+esc(cat.t)+'</p>'+
+        (badge?'<span class="cc-badge">'+badge+'</span>':'')+'<ul class="cc-specs" role="list">'+chips+'</ul></div>'+
+        '<div class="cc-car"><span class="cc-shot"><img src="assets/images/fleet/cut/'+base+'-lg.webp" srcset="assets/images/fleet/cut/'+base+'-560.webp 560w, assets/images/fleet/cut/'+base+'-lg.webp 1100w" sizes="(min-width: 64rem) 30vw, 82vw" alt="'+esc(u.n)+'" loading="lazy" decoding="async"></span></div>'+
+        '<div class="cc-foot"><p class="cc-price"><b>'+esc(u.price).replace(/^IDR\s+/,'<small>IDR</small> ')+'</b><span>/ '+esc(per)+'</span></p>'+drv+
+        '<button class="pill pill-line" type="button" data-book-svc="'+esc(cat.svc)+'" data-book-unit="'+esc(u.n)+'">Book this car</button></div></li>';
     }).join('')}).join('');
   }
 
   // Rails: arrows page by visible width, mouse drag scrolls (touch uses native swipe), arrows disable at the ends.
   document.querySelectorAll('.rail').forEach(function(r){
     var prev=document.querySelector('[data-rail-prev="'+r.id+'"]'),next=document.querySelector('[data-rail-next="'+r.id+'"]');
-    var page=function(d){var c=r.querySelector('.card');var w=c?c.getBoundingClientRect().width+16:300;r.scrollBy({left:d*w*Math.max(1,Math.floor(r.clientWidth/w)),behavior:reduce?'auto':'smooth'})};
+    var page=function(d){var c=r.firstElementChild;var w=c?c.getBoundingClientRect().width+16:300;r.scrollBy({left:d*w*Math.max(1,Math.floor(r.clientWidth/w)),behavior:reduce?'auto':'smooth'})};
     var upd=function(){if(prev)prev.disabled=r.scrollLeft<8;if(next)next.disabled=r.scrollLeft+r.clientWidth>=r.scrollWidth-8};
     if(prev)prev.addEventListener('click',function(){page(-1)});if(next)next.addEventListener('click',function(){page(1)});
     r.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
@@ -42,7 +58,7 @@
     addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));if(moved>5)r.classList.add('dragging');r.scrollLeft=sl-dx});
     // The click that ends a drag fires right after pointerup; clear the flag once it has been handled,
     // so later clicks, key presses and taps (e.g. "Book this car") are never swallowed.
-    addEventListener('pointerup',function(){if(!down)return;down=false;setTimeout(function(){moved=0},0);if(r.classList.contains('dragging')){r.classList.remove('dragging');var c=r.querySelector('.card');if(c){var w=c.getBoundingClientRect().width+16;r.scrollTo({left:Math.round(r.scrollLeft/w)*w,behavior:reduce?'auto':'smooth'})}}});
+    addEventListener('pointerup',function(){if(!down)return;down=false;setTimeout(function(){moved=0},0);if(r.classList.contains('dragging')){r.classList.remove('dragging');var c=r.firstElementChild;if(c){var w=c.getBoundingClientRect().width+16;r.scrollTo({left:Math.round(r.scrollLeft/w)*w,behavior:reduce?'auto':'smooth'})}}});
     r.addEventListener('click',function(e){if(moved>5){e.preventDefault();e.stopPropagation()}},true);
   });
 
