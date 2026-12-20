@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -7,7 +6,7 @@
 <title>CatchRide – Bali Car Rental, Airport Transfer &amp; Private Tours</title>
 <meta content="CatchRide: self drive car rental, private charter with driver, airport transfer and trip planning across Bali. Clean fleet, clear rates, enquiries via WhatsApp." name="description"/>
 <link href="https://yourdomain.com/" rel="canonical"/>
-<meta content="#12302A" name="theme-color"/>
+<meta content="#0B231E" name="theme-color"/>
 <meta content="website" property="og:type"/>
 <meta content="CatchRide" property="og:site_name"/>
 <meta content="CatchRide – Bali Car Rental, Airport Transfer &amp; Private Tours" property="og:title"/>
@@ -21,144 +20,215 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV,SHRP@300..800,0..1,0..100&amp;display=swap" rel="stylesheet"/>
-<script>document.documentElement.classList.add('js');</script><script>window.crImgFail=function(i){var p=i.parentNode;if(!p||p.dataset.failed)return;p.dataset.failed='1';var n=i.getAttribute('alt')||'Vehicle';p.className='vehicle-img vehicle-ph';p.setAttribute('role','img');p.setAttribute('aria-label','Photo of '+n+' coming soon');p.innerHTML='<i data-lucide="car" class="w-9 h-9" aria-hidden="true"></i><span>Photo coming soon</span>';if(window.crIcons)crIcons()};</script>
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<script>tailwind.config={theme:{extend:{colors:{forest:'#12302A',deep:'#0B231E',canopy:'#1C463C',amber:'#F2A63B',cream:'#E9EBE5',paper:'#FAFAF7',ink:'#10241F'},fontFamily:{sans:['Geologica','system-ui','sans-serif'],serif:['Geologica','system-ui','sans-serif']}}}}</script>
-<script defer="" src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-<link href="css/style.css" rel="stylesheet"/>
-<link href="css/components.css" rel="stylesheet"/>
-<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/home.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "CatchRide", "url": "https://yourdomain.com/", "description": "Self drive car rental, private charter with driver, airport transfer and trip planning in Bali.", "telephone": "+6281586187875", "email": "hello.catchride@gmail.com", "areaServed": "Bali, Indonesia", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}], "sameAs": ["https://instagram.com/catchride.bali", "https://facebook.com/catchride.bali"]}</script>
-<style>
-.ph{background-color:#17312c;background-image:linear-gradient(to top,rgba(15,34,30,.85),rgba(15,34,30,.12) 70%),var(--ph),linear-gradient(135deg,#3a6a5e,#17312c);background-size:cover;background-position:center;color:#fff}
-.ph:hover{filter:brightness(1.08)}
-.bgphoto{position:absolute;inset:0;background-size:cover;background-position:center;pointer-events:none}
-</style>
 </head>
-<body class="font-sans text-forest bg-white antialiased" data-base="">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="sticky top-0 z-50 bg-forest text-white border-b border-white/10">
-<div class="wrap h-16 flex items-center justify-between gap-4">
-<a aria-label="CatchRide home" class="text-2xl font-extrabold tracking-tight" href="./">Catch<span class="text-amber">Ride.</span></a>
-<nav aria-label="Main" class="hidden md:flex items-center gap-6 text-sm font-medium text-white/80"><a aria-current="page" class="nav-link hover:text-amber" href="./">Home</a><a class="nav-link hover:text-amber" href="car-rental/">Car Rental</a><a class="nav-link hover:text-amber" href="private-charter/">Private Charter</a><a class="nav-link hover:text-amber" href="airport-transfer/">Airport Transfer</a><a class="nav-link hover:text-amber" href="tours/">Tours</a><a class="nav-link hover:text-amber" href="about/">About</a></nav>
-<div class="flex items-center gap-2">
-<a class="btn btn-amber !py-2.5 !px-5 text-sm hidden sm:inline-flex" href="#book">Book a ride</a>
-<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" class="md:hidden p-2" id="menuBtn" type="button"><i aria-hidden="true" class="w-6 h-6" data-lucide="menu"></i></button>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Open 24 hours, every day</p>
+    <a data-wa href="https://wa.me/6281586187875">WhatsApp +62 815 8618 7875</a>
+  </div>
 </div>
-</div>
-<nav aria-label="Mobile" class="hidden md:hidden border-t border-white/10 px-4 py-4 flex flex-col gap-2 font-medium" id="mobileMenu"><a aria-current="page" class="py-1 text-amber" href="./">Home</a><a class="py-1" href="car-rental/">Car Rental</a><a class="py-1" href="private-charter/">Private Charter</a><a class="py-1" href="airport-transfer/">Airport Transfer</a><a class="py-1" href="tours/">Tours</a><a class="py-1" href="about/">About</a><a class="py-1" href="faq/">FAQ</a><a class="py-1" href="contact/">Contact</a>
-<a class="btn btn-amber mt-2" href="#book">Book a ride</a>
-</nav>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="logo" href="./" aria-label="CatchRide home">Catch<span>Ride.</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="car-rental/">Car Rental</a><a href="private-charter/">Private Charter</a><a href="airport-transfer/">Airport Transfer</a><a href="tours/">Tours</a><a href="about/">About</a>
+    </nav>
+    <div class="head-right">
+      <a class="pill pill-amber head-cta" href="#book">Book a ride</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
 </header>
+<nav class="menu" id="menu" aria-label="Mobile" hidden>
+    <a href="car-rental/">Car Rental</a><a href="private-charter/">Private Charter</a><a href="airport-transfer/">Airport Transfer</a><a href="tours/">Tours</a><a href="about/">About</a><a href="faq/">FAQ</a><a href="contact/">Contact</a>
+    <p class="menu-meta">Open 24 hours, every day<br/>+62 815 8618 7875</p>
+  </nav>
+
 <main id="main">
-<section class="hero" aria-labelledby="heroTitle">
-<div class="wrap hero-grid">
-<div class="hero-copy">
-<h1 class="hero-h1" id="heroTitle">Land in Bali. We'll take it from&nbsp;here.</h1>
-<p class="hero-lede">Car rental with or without a driver, group charters, airport transfers and trip planning. Clean cars, clear rates, ready whenever you are.</p>
-<div class="hero-cta"><a class="btn btn-amber" href="#book">Book a ride</a><a class="btn btn-ghost" data-wa="" href="https://wa.me/6281586187875"><i aria-hidden="true" class="w-4 h-4" data-lucide="message-circle"></i> Chat on WhatsApp</a></div>
-<p class="hero-meta"><i aria-hidden="true" class="w-4 h-4" data-lucide="clock"></i> Open 24 hours, every day. Pick-up anywhere in Bali.</p>
-</div>
-<figure class="hero-map"><svg class="bali" viewBox="0 0 1000 689" role="img" aria-labelledby="mapT"><title id="mapT">Map of Bali with routes from Ngurah Rai Airport to Canggu, Seminyak, Sanur, Uluwatu, Pandawa Beach, Ubud, Jatiluwih and Mount Batur</title>
-<g class="grat" aria-hidden="true"><line x1="74.1" y1="0" x2="74.1" y2="689"/><line x1="259.3" y1="0" x2="259.3" y2="689"/><line x1="444.4" y1="0" x2="444.4" y2="689"/><line x1="629.6" y1="0" x2="629.6" y2="689"/><line x1="814.8" y1="0" x2="814.8" y2="689"/><line x1="1000" y1="0" x2="1000" y2="689"/><line x1="0" y1="15" x2="1000" y2="15"/><line x1="0" y1="202.2" x2="1000" y2="202.2"/><line x1="0" y1="389.4" x2="1000" y2="389.4"/><line x1="0" y1="576.6" x2="1000" y2="576.6"/></g><text class="coord" x="80.1" y="679">114.5° E</text><text class="coord" x="994" y="383.4" text-anchor="end">8.5° S</text>
-<path class="land" d="M850.8,514.3L869.4,518.1L880.1,535.8L888.1,553.5L901.4,568.7L906.8,590.2L893.4,604.1L880.1,619.3L858.8,613.0L818.8,585.1L805.4,570.0L794.8,566.2L792.1,562.4L794.8,557.3L818.8,523.2L826.8,516.9L840.1,519.4L850.8,514.3ZM904.1,231.1L928.1,253.9L957.4,272.8L973.4,295.6L962.8,328.5L954.8,336.1L933.4,356.3L917.4,363.9L901.4,384.1L893.4,390.4L840.1,394.2L832.1,398.0L826.8,414.5L813.4,425.8L714.8,462.5L682.8,481.5L658.8,508.0L642.8,538.4L632.1,549.7L616.1,554.8L602.8,559.9L594.8,573.8L597.4,591.5L608.1,605.4L613.4,600.3L610.8,597.8L602.8,585.1L616.1,580.1L621.4,592.7L618.8,629.4L613.4,637.0L602.8,643.3L589.4,649.6L578.8,652.2L560.1,653.4L544.1,652.2L528.1,648.4L514.8,639.5L514.8,628.1L530.8,616.8L562.8,600.3L570.8,590.2L578.8,573.8L581.4,556.1L576.1,542.2L573.4,537.1L560.1,510.5L554.8,508.0L546.8,505.5L541.4,503.0L520.1,486.5L512.1,475.1L506.8,465.0L501.4,453.7L488.1,442.3L461.4,425.8L410.8,377.8L389.4,365.1L293.4,318.4L264.1,313.3L176.1,313.3L152.1,304.5L128.1,286.8L109.4,265.3L50.8,178.0L34.8,106.0L40.1,85.7L61.4,81.9L77.4,83.2L88.1,89.5L93.4,99.6L104.1,111.0L114.8,114.8L125.4,112.3L146.8,98.4L157.4,106.0L173.4,109.7L202.8,113.5L216.1,116.1L338.8,159.1L365.4,150.2L432.1,150.2L461.4,143.9L490.8,122.4L544.1,69.3L573.4,56.6L586.8,56.6L602.8,59.2L618.8,65.5L632.1,74.3L642.8,81.9L693.4,93.3L816.1,143.9L840.1,160.3L864.1,180.5L904.1,231.1Z"/>
-<g class="peaks" aria-hidden="true"><path class="peak" d="M812.7,277.8 L820.7,263.8 L828.7,277.8 Z"/><text class="peak-t" x="834.7" y="276.8">Mt Agung, 3,031 m</text></g>
-<g class="routes" aria-hidden="true"><path pathLength="1" style="--i:0" d="M568.1,575.1 Q573.7,533.3 546.7,500.9"/><path pathLength="1" style="--i:1" d="M568.1,575.1 Q575.5,552.4 563.7,531.6"/><path pathLength="1" style="--i:2" d="M568.1,575.1 Q611.9,571.1 638.5,536.1"/><path pathLength="1" style="--i:3" d="M568.1,575.1 Q524.4,592.0 507.4,635.7"/><path pathLength="1" style="--i:4" d="M568.1,575.1 Q559.9,614.8 583.7,647.7"/><path pathLength="1" style="--i:5" d="M568.1,575.1 Q643.4,500.5 639.3,394.6"/><path pathLength="1" style="--i:6" d="M568.1,575.1 Q614.5,428.3 541.5,292.8"/><path pathLength="1" style="--i:7" d="M568.1,575.1 Q700.7,408.3 722.2,196.2"/></g>
-<g class="pins" aria-hidden="true"><circle style="--i:0" cx="546.7" cy="500.9" r="5"/><circle style="--i:1" cx="563.7" cy="531.6" r="5"/><circle style="--i:2" cx="638.5" cy="536.1" r="5"/><circle style="--i:3" cx="507.4" cy="635.7" r="5"/><circle style="--i:4" cx="583.7" cy="647.7" r="5"/><circle style="--i:5" cx="639.3" cy="394.6" r="5"/><circle style="--i:6" cx="541.5" cy="292.8" r="5"/><circle style="--i:7" cx="722.2" cy="196.2" r="5"/></g>
-<g class="labels" aria-hidden="true"><text style="--i:0" x="532.7" y="504.9" text-anchor="end">Canggu</text><text style="--i:1" x="549.7" y="539.6" text-anchor="end">Seminyak</text><text style="--i:2" x="652.5" y="541.1" text-anchor="start">Sanur</text><text style="--i:3" x="493.4" y="641.7" text-anchor="end">Uluwatu</text><text style="--i:4" x="597.7" y="657.7" text-anchor="start">Pandawa Beach</text><text style="--i:5" x="653.3" y="399.6" text-anchor="start">Ubud</text><text style="--i:6" x="527.5" y="297.8" text-anchor="end">Jatiluwih</text><text style="--i:7" x="736.2" y="190.2" text-anchor="start">Mount Batur</text></g>
-<g class="dps" aria-hidden="true"><circle class="dps-ring" cx="568.1" cy="575.1" r="22"/><circle class="dps-dot" cx="568.1" cy="575.1" r="9"/><text class="dps-t" x="596" y="586">Ngurah Rai Airport (DPS)</text></g>
-</svg></figure>
-</div>
-<nav aria-label="Services" class="wrap svc-rail">
-<a class="svc" href="airport-transfer/"><i aria-hidden="true" class="w-5 h-5" data-lucide="plane-landing"></i><span class="svc-n">Airport transfer</span><span class="svc-d">Met at arrivals, price confirmed before you fly</span></a>
-<a class="svc" href="car-rental/"><i aria-hidden="true" class="w-5 h-5" data-lucide="car"></i><span class="svc-n">Car rental</span><span class="svc-d">Self drive or with a driver, from <b>IDR 300,000</b> a day</span></a>
-<a class="svc" href="private-charter/"><i aria-hidden="true" class="w-5 h-5" data-lucide="bus"></i><span class="svc-n">Private charter</span><span class="svc-d">Hiace vans for families and groups, from <b>IDR 1,300,000</b></span></a>
-<a class="svc" href="tours/"><i aria-hidden="true" class="w-5 h-5" data-lucide="compass"></i><span class="svc-n">Tours</span><span class="svc-d">Plan your days with a guide in 5 languages</span></a>
-</nav>
-</section><section class="sec-lg fleet" aria-labelledby="fleetTitle"><div class="wrap">
-<div class="sec-head"><h2 class="fl-h2" id="fleetTitle">Choose the ride that fits your journey.</h2>
-<p>Rent a car to drive yourself or with a driver, or book a Hiace Private Charter for your group. Prices are per vehicle.</p></div>
-<ul class="fleet-list" role="list">
-<li class="fleet-row"><a class="fleet-link" href="car-rental/#city-cars"><span class="fleet-img"><img alt="Honda Brio Satya, an example from the City Cars range" decoding="async" height="500" loading="lazy" src="assets/images/fleet/honda-brio-satya.webp" width="800"/></span>
-<span class="fleet-name"><span class="fleet-t">City Cars</span><span class="fleet-d">Nimble hatchbacks and practical MPVs for getting around Canggu, Seminyak and beyond.</span></span>
-<span class="spec"><span class="spec-k">Seats</span><span class="spec-v num">5–7</span></span>
-<span class="spec"><span class="spec-k">Gearbox</span><span class="spec-v">Automatic</span></span>
-<span class="spec"><span class="spec-k">With driver and fuel</span><span class="spec-v num">IDR 600,000</span><span class="spec-u">per 10 hours</span></span>
-<span class="spec spec-price"><span class="spec-k">From</span><span class="spec-v num">IDR 300,000</span><span class="spec-u">per 24 hours</span></span>
-<span class="fleet-go">See City Cars<i aria-hidden="true" class="w-4 h-4" data-lucide="chevron-right"></i></span></a></li>
-<li class="fleet-row"><a class="fleet-link" href="car-rental/#compact-suvs"><span class="fleet-img"><img alt="Honda HR-V, an example from the Compact SUVs range" decoding="async" height="500" loading="lazy" src="assets/images/fleet/honda-hr-v.webp" width="800"/></span>
-<span class="fleet-name"><span class="fleet-t">Compact SUVs</span><span class="fleet-d">Extra power and a high seating position for Ubud hills and long-distance tours.</span></span>
-<span class="spec"><span class="spec-k">Seats</span><span class="spec-v num">5–7</span></span>
-<span class="spec"><span class="spec-k">Gearbox</span><span class="spec-v">Automatic</span></span>
-<span class="spec"><span class="spec-k">With driver and fuel</span><span class="spec-v num">IDR 900,000</span><span class="spec-u">per 10 hours</span></span>
-<span class="spec spec-price"><span class="spec-k">From</span><span class="spec-v num">IDR 500,000</span><span class="spec-u">per 24 hours</span></span>
-<span class="fleet-go">See Compact SUVs<i aria-hidden="true" class="w-4 h-4" data-lucide="chevron-right"></i></span></a></li>
-<li class="fleet-row"><a class="fleet-link" href="car-rental/#premium-cars"><span class="fleet-img"><img alt="Toyota Fortuner GR Sport, an example from the Premium Cars range" decoding="async" height="500" loading="lazy" src="assets/images/fleet/toyota-fortuner-gr-sport.webp" width="800"/></span>
-<span class="fleet-name"><span class="fleet-t">Premium Cars</span><span class="fleet-d">Comfortable and classy for executive trips, weddings and VIP tours.</span></span>
-<span class="spec"><span class="spec-k">Seats</span><span class="spec-v num">7</span></span>
-<span class="spec"><span class="spec-k">Gearbox</span><span class="spec-v">Automatic</span></span>
-<span class="spec"><span class="spec-k">With driver and fuel</span><span class="spec-v num">IDR 1,200,000</span><span class="spec-u">per 10 hours</span></span>
-<span class="spec spec-price"><span class="spec-k">From</span><span class="spec-v num">IDR 700,000</span><span class="spec-u">per calendar day</span></span>
-<span class="fleet-go">See Premium Cars<i aria-hidden="true" class="w-4 h-4" data-lucide="chevron-right"></i></span></a></li>
-<li class="fleet-row"><a class="fleet-link" href="private-charter/"><span class="fleet-img"><img alt="Toyota Hiace Premio, an example from the Private Charter range" decoding="async" height="500" loading="lazy" src="assets/images/fleet/toyota-hiace-premio.webp" width="800"/></span>
-<span class="fleet-name"><span class="fleet-t">Private Charter</span><span class="fleet-d">Spacious Hiace vans for big families and groups. Driver included.</span></span>
-<span class="spec"><span class="spec-k">Seats</span><span class="spec-v num">12–15</span></span>
-<span class="spec"><span class="spec-k">Gearbox</span><span class="spec-v">Manual</span></span>
-<span class="spec"><span class="spec-k">With driver and fuel</span><span class="spec-v">Included</span><span class="spec-u">in the price</span></span>
-<span class="spec spec-price"><span class="spec-k">From</span><span class="spec-v num">IDR 1,300,000</span><span class="spec-u">per 10 hours, driver and fuel included</span></span>
-<span class="fleet-go">See Private Charter<i aria-hidden="true" class="w-4 h-4" data-lucide="chevron-right"></i></span></a></li>
-</ul>
-<p class="fine">City Cars and Compact SUVs are priced per 24 hours, Premium Cars per calendar day, the Alphard and Private Charter per 10 hours. Photos are for reference only; the actual unit may vary depending on fleet availability.</p>
-</div></section><section class="sec-lg places" aria-labelledby="placesTitle"><div class="wrap">
-<div class="sec-head sec-head-row"><div><h2 class="fl-h2" id="placesTitle">Popular places to explore in Bali.</h2>
-<p>Tell us where you want to go and we plan the route, the driver and the day.</p></div><a class="btn btn-line" href="tours/">Plan your trip</a></div>
-<div class="place-grid"><a class="place place-0" href="tours/#c-beaches"><img alt="" decoding="async" loading="lazy" src="assets/images/destinations/beaches.jpg"/><span class="place-body"><span class="place-t">Beaches</span><span class="place-s">White sand, cliffs and the best sunsets.</span><span class="place-w"><i aria-hidden="true" class="w-3.5 h-3.5" data-lucide="map-pin"></i> Pandawa, Melasti, Padang Padang</span></span></a><a class="place place-1" href="tours/#c-mountains"><img alt="" decoding="async" loading="lazy" src="assets/images/destinations/mountains.jpg"/><span class="place-body"><span class="place-t">Mountains &amp; Highlands</span><span class="place-s">Cool air, lakes and sweeping green.</span><span class="place-w"><i aria-hidden="true" class="w-3.5 h-3.5" data-lucide="map-pin"></i> Mount Batur, Jatiluwih</span></span></a><a class="place place-2" href="tours/#c-activities"><img alt="" decoding="async" loading="lazy" src="assets/images/destinations/activities.jpg"/><span class="place-body"><span class="place-t">Activities</span><span class="place-s">Adrenaline, culture and big moments.</span><span class="place-w"><i aria-hidden="true" class="w-3.5 h-3.5" data-lucide="map-pin"></i> Ubud and the island</span></span></a><a class="place place-3" href="tours/#c-urban"><img alt="" decoding="async" loading="lazy" src="assets/images/destinations/urban.jpg"/><span class="place-body"><span class="place-t">Urban Lifestyle</span><span class="place-s">Cafes, beach clubs, galleries and lively nights.</span><span class="place-w"><i aria-hidden="true" class="w-3.5 h-3.5" data-lucide="map-pin"></i> Canggu, Seminyak, Sanur</span></span></a></div>
-</div></section><section aria-labelledby="rvTitle" class="rv-sec bg-deep text-white relative overflow-hidden" data-reviews="" data-max="8" hidden="" id="reviews"><div class="relative z-10 wrap">
-<div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5"><div><h2 class="fl-h3 font-extrabold leading-[1.1]" id="rvTitle">Stories from the road.</h2><div class="mt-3" data-rv-summary=""></div></div>
-<div class="flex items-center gap-3"><span class="flex flex-wrap gap-2" data-rv-cta=""></span><span class="rv-nav flex gap-2"><button aria-label="Previous reviews" class="rv-btn" data-rv-prev="" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="arrow-left"></i></button><button aria-label="Next reviews" class="rv-btn" data-rv-next="" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="arrow-right"></i></button></span></div></div>
-<div aria-label="Guest reviews" class="rv-track mt-8" data-rv-track="" tabindex="0"></div>
-</div></section><section class="sec-lg bg-cream" data-hide-when-reviews=""><div class="wrap"><h2 class="fl-h3 font-extrabold">Why CatchRide?</h2><div class="mt-10 grid fgrid fg-4 gap-8"><div><span class="w-16 h-16 rounded-2xl bg-forest text-amber grid place-items-center"><i aria-hidden="true" class="w-8 h-8" data-lucide="shield-check"></i></span><h3 class="mt-5 font-bold text-xl">Verified Drivers</h3><p class="mt-1 text-forest/70">Experienced, friendly and ID-checked by our team.</p></div><div><span class="w-16 h-16 rounded-2xl bg-forest text-amber grid place-items-center"><i aria-hidden="true" class="w-8 h-8" data-lucide="clock"></i></span><h3 class="mt-5 font-bold text-xl">On Time</h3><p class="mt-1 text-forest/70">Pickup and drop-off on schedule, so your plans stay on track.</p></div><div><span class="w-16 h-16 rounded-2xl bg-forest text-amber grid place-items-center"><i aria-hidden="true" class="w-8 h-8" data-lucide="receipt"></i></span><h3 class="mt-5 font-bold text-xl">Transparent Rates</h3><p class="mt-1 text-forest/70">Clear prices upfront, no hidden fees.</p></div><div><span class="w-16 h-16 rounded-2xl bg-forest text-amber grid place-items-center"><i aria-hidden="true" class="w-8 h-8" data-lucide="sparkles"></i></span><h3 class="mt-5 font-bold text-xl">Clean &amp; Well-Kept Fleet</h3><p class="mt-1 text-forest/70">Every unit is checked and cleaned before handover.</p></div></div></div></section><section class="sec-lg bg-forest text-white scroll-mt-16 relative overflow-hidden" id="book">
-<div aria-hidden="true" class="bgphoto" style="background-image:linear-gradient(rgba(23,49,44,.72),rgba(15,34,30,.86)),url(assets/images/backgrounds/booking-bali-sunset.jpg)"></div>
-<div class="relative z-10 wrap grid lg:grid-cols-[.9fr_1.1fr] gap-12 items-start">
-<div class="lg:sticky lg:top-28">
-<h2 class="fl-h2 font-extrabold leading-[1.1]">One form for every way to ride.</h2>
-<p class="mt-4 text-white/75 max-w-md">Choose your service, share a few details and we'll confirm availability and price on WhatsApp.</p>
-<ol class="mt-8 space-y-6"><li class="flex gap-4"><span aria-hidden="true" class="shrink-0 w-11 h-11 rounded-full bg-amber text-forest grid place-items-center font-extrabold">1</span><div><h3 class="font-bold text-lg">Choose your service</h3><p class="text-white/70">Airport transfer, car rental, private charter or private tour.</p></div></li><li class="flex gap-4"><span aria-hidden="true" class="shrink-0 w-11 h-11 rounded-full bg-amber text-forest grid place-items-center font-extrabold">2</span><div><h3 class="font-bold text-lg">Share a few details</h3><p class="text-white/70">Each service only asks what we need.</p></div></li><li class="flex gap-4"><span aria-hidden="true" class="shrink-0 w-11 h-11 rounded-full bg-amber text-forest grid place-items-center font-extrabold">3</span><div><h3 class="font-bold text-lg">Confirm on WhatsApp</h3><p class="text-white/70">Our admin checks availability and sends the price.</p></div></li></ol>
-<p class="mt-8 text-sm text-white/65">Prefer to chat? <a class="underline hover:text-amber" data-wa="" href="https://wa.me/6281586187875">Message us on WhatsApp</a> or call <a class="underline hover:text-amber" href="tel:+6281586187875">+62 815 8618 7875</a>.</p>
-</div>
-<form class="rounded-[2rem] bg-cream text-forest p-6 md:p-8 shadow-2xl shadow-black/40 space-y-4" data-default-service="Airport Transfer" id="bookForm">
-<h3 class="text-2xl font-extrabold">Booking Enquiry</h3>
-<label class="block"><span class="text-sm font-semibold">Service</span><select class="fld" id="svc"><option>Airport Transfer</option><option>Car Rental</option><option>Private Charter</option><option>Private Tour</option></select></label>
-<p class="text-sm text-forest/65" id="hint"></p>
-<label class="block"><span class="text-sm font-semibold">Full Name</span><input autocomplete="name" class="fld" id="bName" placeholder="Full name" required=""/></label>
-<div class="grp space-y-4" data-s="Airport Transfer"><div class="grid grid-cols-2 gap-3"><div><span class="text-sm font-semibold" id="aPaxL">Guests</span><div class="step mt-1 flex items-center justify-between bg-white rounded-2xl p-1.5"><button aria-label="Decrease Guests" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="-1" data-step="aPax" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="minus"></i></button><input aria-labelledby="aPaxL" class="w-12 text-center font-bold bg-transparent outline-none" id="aPax" max="14" min="1" type="number" value="2"/><button aria-label="Increase Guests" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="1" data-step="aPax" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="plus"></i></button></div></div><div><span class="text-sm font-semibold" id="aBagL">Luggage</span><div class="step mt-1 flex items-center justify-between bg-white rounded-2xl p-1.5"><button aria-label="Decrease Luggage" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="-1" data-step="aBag" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="minus"></i></button><input aria-labelledby="aBagL" class="w-12 text-center font-bold bg-transparent outline-none" id="aBag" max="20" min="0" type="number" value="2"/><button aria-label="Increase Luggage" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="1" data-step="aBag" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="plus"></i></button></div></div></div><label class="block"><span class="text-sm font-semibold">Arrival Date</span><input class="fld" id="aDate" required="" type="date"/></label><label class="block"><span class="text-sm font-semibold">Destination</span><input class="fld" id="aDest" placeholder="Hotel, villa or area (e.g. Canggu)" required=""/></label><label class="block"><span class="text-sm font-semibold">Flight number or notes <span class="font-normal text-forest/50">(optional)</span></span><input class="fld" id="aNote" placeholder="e.g. flight number, or a ride to the airport"/></label></div>
-<div class="grp space-y-4" data-s="Car Rental"><label class="block"><span class="text-sm font-semibold">Nationality</span><input autocomplete="country-name" class="fld" id="sNat" placeholder="e.g. Australian" required=""/></label><label class="block"><span class="text-sm font-semibold">Choose Fleet</span><select class="fld" id="sFleet" required=""><option value="">Choose a vehicle…</option><optgroup label="City Cars"><option>Toyota Agya 21'-24'</option><option>Honda Brio Satya 21'-26'</option><option>All New Xenia 22'-25'</option><option>Toyota Veloz Hybrid 26'</option><option>Mitsubishi New Xpander</option></optgroup><optgroup label="Compact SUVs"><option>Honda HR-V 21'</option><option>Hyundai Creta Prime 22'</option><option>Toyota Innova Reborn G</option></optgroup><optgroup label="Premium Cars"><option>Toyota Innova Zenix G</option><option>Toyota Innova Zenix Q</option><option>Toyota Fortuner GR Sport 22'-24'</option><option>Mitsubishi Pajero Sport 22'-23'</option><option>Toyota Alphard Facelift 23'</option></optgroup></select></label><div><span class="text-sm font-semibold" id="sQtyL">Fleet Amount</span><div class="step mt-1 flex items-center justify-between bg-white rounded-2xl p-1.5"><button aria-label="Decrease Fleet Amount" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="-1" data-step="sQty" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="minus"></i></button><input aria-labelledby="sQtyL" class="w-12 text-center font-bold bg-transparent outline-none" id="sQty" max="20" min="1" type="number" value="1"/><button aria-label="Increase Fleet Amount" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="1" data-step="sQty" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="plus"></i></button></div></div><label class="block"><span class="text-sm font-semibold">Pick-up Date</span><input class="fld" id="sDate" required="" type="date"/></label><label class="block"><span class="text-sm font-semibold">Return Date</span><input class="fld" id="sReturn" required="" type="date"/></label><label class="block"><span class="text-sm font-semibold">Driver Option</span><select class="fld" id="sDriver"><option>Without driver (self drive)</option><option>With driver</option></select></label></div>
-<div class="grp space-y-4" data-s="Private Charter"><div><span class="text-sm font-semibold" id="dPaxL">Number of People</span><div class="step mt-1 flex items-center justify-between bg-white rounded-2xl p-1.5"><button aria-label="Decrease Number of People" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="-1" data-step="dPax" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="minus"></i></button><input aria-labelledby="dPaxL" class="w-12 text-center font-bold bg-transparent outline-none" id="dPax" max="14" min="1" type="number" value="2"/><button aria-label="Increase Number of People" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="1" data-step="dPax" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="plus"></i></button></div></div><label class="block"><span class="text-sm font-semibold">Vehicle <span class="font-normal text-forest/50">(optional)</span></span><select class="fld" id="dVeh"><option value="">No preference</option><option>Toyota Hiace Commuter</option><option>Toyota Hiace Premio</option></select></label><label class="block"><span class="text-sm font-semibold">Pick-up Point</span><input class="fld" id="dPick" placeholder="Hotel, address or airport" required=""/></label><label class="block"><span class="text-sm font-semibold">Start Date &amp; Time</span><input class="fld" id="dStart" required="" type="datetime-local"/></label></div>
-<div class="grp space-y-4" data-s="Private Tour"><div><span class="text-sm font-semibold" id="tPaxL">Number of People</span><div class="step mt-1 flex items-center justify-between bg-white rounded-2xl p-1.5"><button aria-label="Decrease Number of People" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="-1" data-step="tPax" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="minus"></i></button><input aria-labelledby="tPaxL" class="w-12 text-center font-bold bg-transparent outline-none" id="tPax" max="20" min="1" type="number" value="2"/><button aria-label="Increase Number of People" class="w-10 h-10 rounded-xl bg-cream grid place-items-center" data-d="1" data-step="tPax" type="button"><i aria-hidden="true" class="w-4 h-4" data-lucide="plus"></i></button></div></div><label class="block"><span class="text-sm font-semibold">Interests</span><textarea class="fld" id="tInt" placeholder="e.g. beaches, temples, waterfalls, cafés, a sunrise hike…" required="" rows="3"></textarea></label><label class="block"><span class="text-sm font-semibold">When Do You Want to Go?</span><input class="fld" id="tDate" required="" type="date"/></label><label class="block"><span class="text-sm font-semibold">Preferred Guide Language <span class="font-normal text-forest/50">(optional)</span></span><select class="fld" id="tLang"><option value="">No preference</option><option>English</option><option>French</option><option>Korean</option><option>Chinese</option><option>Japanese</option></select></label></div>
-<p aria-live="polite" class="form-error" id="formError" role="alert"></p>
-<button class="btn w-full btn-forest" type="submit"><i aria-hidden="true" class="w-4 h-4" data-lucide="send"></i> Send enquiry on WhatsApp</button>
-<p class="text-xs text-center text-forest/60">This opens WhatsApp with your details. Nothing is booked until our admin confirms availability and price with you.</p>
-</form>
-</div>
+
+<!-- Hero: full-bleed fading carousel, one slide per service -->
+<section class="hero" aria-roledescription="carousel" aria-label="CatchRide services" data-fade>
+  <div class="hero-track">
+    <article class="slide is-on" aria-roledescription="slide" aria-label="1 of 4">
+      <img src="assets/images/hero/bali-rice-terrace.jpg" alt="Rice terraces in central Bali" fetchpriority="high"/>
+      <div class="slide-copy">
+        <h2>Car rental, with or without a driver</h2>
+        <p>City cars from IDR 300,000 a day. Add a driver and fuel for 10 hours from IDR 600,000.</p>
+        <a class="pill pill-line" href="car-rental/">See the fleet</a>
+      </div>
+    </article>
+    <article class="slide" aria-roledescription="slide" aria-label="2 of 4">
+      <img src="assets/images/backgrounds/booking-bali-sunset.jpg" alt="Sunset over a Bali beach" loading="lazy"/>
+      <div class="slide-copy">
+        <h2>Airport transfer, the moment you land</h2>
+        <p>Your driver meets you at arrivals at Ngurah Rai. The price is confirmed on WhatsApp before you fly.</p>
+        <a class="pill pill-line" href="airport-transfer/">Book a transfer</a>
+      </div>
+    </article>
+    <article class="slide" aria-roledescription="slide" aria-label="3 of 4">
+      <img src="assets/images/backgrounds/private-charter-group.webp" alt="A group loading into a Toyota Hiace beside rice fields" loading="lazy"/>
+      <div class="slide-copy">
+        <h2>Private charter for groups</h2>
+        <p>A Hiace van and driver for 12 to 15 people, from IDR 1,300,000 for 10 hours.</p>
+        <a class="pill pill-line" href="private-charter/">See the vans</a>
+      </div>
+    </article>
+    <article class="slide" aria-roledescription="slide" aria-label="4 of 4">
+      <img src="assets/images/destinations/beaches.jpg" alt="Limestone cliffs above a beach in south Bali" loading="lazy"/>
+      <div class="slide-copy">
+        <h2>Tours shaped around you</h2>
+        <p>Pick the places, and we plan the route with a guide who speaks your language.</p>
+        <a class="pill pill-line" href="tours/">Plan your trip</a>
+      </div>
+    </article>
+  </div>
+  <button class="round prev" type="button" aria-label="Previous slide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="round next" type="button" aria-label="Next slide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="dots" role="tablist" aria-label="Choose a slide"></div>
 </section>
+
+<!-- Statement -->
+<section class="statement">
+  <div class="wrap">
+    <h1>Land in Bali.<br/>We'll take it<br/>from here.</h1>
+    <p>CatchRide is car rental, airport transfers, group charters and trip planning across Bali. Clean cars, clear rates, and a team on WhatsApp around the clock.</p>
+  </div>
+</section>
+
+<!-- Fleet: swipeable cards that peek past the edge -->
+<section class="rail-sec" aria-labelledby="fleetT">
+  <div class="wrap rail-head">
+    <h2 class="bar-title" id="fleetT">The fleet</h2>
+    <div class="rail-nav">
+      <a class="textlink" href="car-rental/">See all cars</a>
+      <button class="round round-sm" type="button" data-rail-prev="fleet" aria-label="Previous cars"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="round round-sm" type="button" data-rail-next="fleet" aria-label="Next cars"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <ul class="rail" id="fleet" role="list" tabindex="0" aria-label="Fleet, scroll sideways for more"></ul>
+</section>
+
+<!-- Running text -->
+<section class="ticker" aria-label="What we do">
+  <div class="ticker-track" aria-hidden="true"></div>
+  <p class="sr-only">Open 24 hours. Pick-up anywhere in Bali. Airport transfers. Self drive or with a driver. Hiace charters for groups. Guides in 5 languages.</p>
+</section>
+
+<!-- Light feature band -->
+<section class="feature" aria-labelledby="ftT">
+  <div class="wrap">
+    <img src="assets/images/hero/catchride-fleet-lineup.webp" alt="CatchRide cars lined up" loading="lazy" width="1080" height="525"/>
+    <h2 id="ftT">Checked and cleaned before every handover</h2>
+    <p>ID-checked drivers, on-time pick-ups, and prices you see before you book.</p>
+    <a class="pill pill-dark" href="about/">About CatchRide</a>
+  </div>
+</section>
+
+<!-- Explore: square grid with hairline gaps -->
+<section class="grid-sec" aria-labelledby="exT">
+  <div class="wrap rail-head">
+    <h2 class="bar-title" id="exT">Explore Bali</h2>
+    <a class="textlink" href="tours/">Plan your trip</a>
+  </div>
+  <div class="sq-grid">
+    <a class="sq" href="tours/#c-beaches"><img src="assets/images/destinations/beaches.jpg" alt="" loading="lazy"/><span><b>Beaches</b>Pandawa, Melasti, Padang Padang</span></a>
+    <a class="sq" href="tours/#c-mountains"><img src="assets/images/destinations/mountains.jpg" alt="" loading="lazy"/><span><b>Mountains &amp; Highlands</b>Mount Batur, Jatiluwih</span></a>
+    <a class="sq" href="tours/#c-activities"><img src="assets/images/destinations/activities.jpg" alt="" loading="lazy"/><span><b>Activities</b>Rafting, ATVs, Kecak at Uluwatu</span></a>
+    <a class="sq" href="tours/#c-urban"><img src="assets/images/destinations/urban.jpg" alt="" loading="lazy"/><span><b>Urban Lifestyle</b>Canggu, Seminyak, Ubud</span></a>
+    <a class="sq" href="tours/#c-urban"><img src="assets/images/destinations/urban-alt.jpg" alt="" loading="lazy"/><span><b>Sunsets</b>Beach clubs on the west coast</span></a>
+    <a class="sq sq-text" href="tours/"><span><b>Guides in 5 languages</b>English, Français, 한국어, 中文, 日本語</span><span class="pill pill-line">Plan your trip</span></a>
+  </div>
+</section>
+
+<!-- Reviews (from js/data.js; hidden when there are none) -->
+<section class="quote" id="reviews" aria-labelledby="rvT" hidden>
+  <div class="wrap">
+    <h2 class="sr-only" id="rvT">Guest reviews</h2>
+    <div class="quote-list" data-quotes></div>
+  </div>
+</section>
+
+<!-- Booking enquiry -->
+<section class="book" id="book" aria-labelledby="bookT">
+  <div class="wrap book-grid">
+    <div class="book-intro">
+      <h2 class="bar-title" id="bookT">Book a ride</h2>
+      <p class="book-lede">Choose your service, share a few details, and we confirm availability and the price on WhatsApp.</p>
+      <ol class="book-steps">
+        <li><b>Choose your service</b><span>Airport transfer, car rental, private charter or private tour.</span></li>
+        <li><b>Share a few details</b><span>Each service only asks what we need.</span></li>
+        <li><b>Confirm on WhatsApp</b><span>Our admin checks availability and sends the price.</span></li>
+      </ol>
+      <p class="book-alt">Prefer to chat? <a data-wa href="https://wa.me/6281586187875">Message us on WhatsApp</a> or call <a href="tel:+6281586187875">+62 815 8618 7875</a>.</p>
+    </div>
+    <form class="book-form" data-default-service="Airport Transfer" id="bookForm">
+      <label class="fld-w"><span class="fld-l">Service</span><select class="fld" id="svc"><option>Airport Transfer</option><option>Car Rental</option><option>Private Charter</option><option>Private Tour</option></select></label>
+      <p class="fld-hint" id="hint"></p>
+      <label class="fld-w"><span class="fld-l">Full name</span><input autocomplete="name" class="fld" id="bName" placeholder="Full name" required=""/></label>
+      <div class="grp" data-s="Airport Transfer">
+        <div class="fld-row"><div class="fld-step"><span class="fld-l" id="aPaxL">Guests</span><div class="step"><button aria-label="Decrease Guests" data-d="-1" data-step="aPax" type="button">−</button><input aria-labelledby="aPaxL" id="aPax" max="14" min="1" type="number" value="2" inputmode="numeric"/><button aria-label="Increase Guests" data-d="1" data-step="aPax" type="button">+</button></div></div><div class="fld-step"><span class="fld-l" id="aBagL">Luggage</span><div class="step"><button aria-label="Decrease Luggage" data-d="-1" data-step="aBag" type="button">−</button><input aria-labelledby="aBagL" id="aBag" max="20" min="0" type="number" value="2" inputmode="numeric"/><button aria-label="Increase Luggage" data-d="1" data-step="aBag" type="button">+</button></div></div></div>
+        <label class="fld-w"><span class="fld-l">Arrival date</span><input class="fld" id="aDate" required="" type="date"/></label>
+        <label class="fld-w"><span class="fld-l">Destination</span><input class="fld" id="aDest" placeholder="Hotel, villa or area (e.g. Canggu)" required=""/></label>
+        <label class="fld-w"><span class="fld-l">Flight number or notes <i>(optional)</i></span><input class="fld" id="aNote" placeholder="e.g. flight number, or a ride to the airport"/></label>
+      </div>
+      <div class="grp" data-s="Car Rental">
+        <label class="fld-w"><span class="fld-l">Nationality</span><input autocomplete="country-name" class="fld" id="sNat" placeholder="e.g. Australian" required=""/></label>
+        <label class="fld-w"><span class="fld-l">Choose a car</span><select class="fld" id="sFleet" required=""><option value="">Choose a vehicle…</option><optgroup label="City Cars"><option>Toyota Agya 21'-24'</option><option>Honda Brio Satya 21'-26'</option><option>All New Xenia 22'-25'</option><option>Toyota Veloz Hybrid 26'</option><option>Mitsubishi New Xpander</option></optgroup><optgroup label="Compact SUVs"><option>Honda HR-V 21'</option><option>Hyundai Creta Prime 22'</option><option>Toyota Innova Reborn G</option></optgroup><optgroup label="Premium Cars"><option>Toyota Innova Zenix G</option><option>Toyota Innova Zenix Q</option><option>Toyota Fortuner GR Sport 22'-24'</option><option>Mitsubishi Pajero Sport 22'-23'</option><option>Toyota Alphard Facelift 23'</option></optgroup></select></label>
+        <div class="fld-step"><span class="fld-l" id="sQtyL">Number of cars</span><div class="step"><button aria-label="Decrease Number of cars" data-d="-1" data-step="sQty" type="button">−</button><input aria-labelledby="sQtyL" id="sQty" max="20" min="1" type="number" value="1" inputmode="numeric"/><button aria-label="Increase Number of cars" data-d="1" data-step="sQty" type="button">+</button></div></div>
+        <div class="fld-row"><label class="fld-w"><span class="fld-l">Pick-up date</span><input class="fld" id="sDate" required="" type="date"/></label><label class="fld-w"><span class="fld-l">Return date</span><input class="fld" id="sReturn" required="" type="date"/></label></div>
+        <label class="fld-w"><span class="fld-l">Driver</span><select class="fld" id="sDriver"><option>Without driver (self drive)</option><option>With driver</option></select></label>
+      </div>
+      <div class="grp" data-s="Private Charter">
+        <div class="fld-step"><span class="fld-l" id="dPaxL">Number of people</span><div class="step"><button aria-label="Decrease Number of people" data-d="-1" data-step="dPax" type="button">−</button><input aria-labelledby="dPaxL" id="dPax" max="14" min="1" type="number" value="2" inputmode="numeric"/><button aria-label="Increase Number of people" data-d="1" data-step="dPax" type="button">+</button></div></div>
+        <label class="fld-w"><span class="fld-l">Vehicle <i>(optional)</i></span><select class="fld" id="dVeh"><option value="">No preference</option><option>Toyota Hiace Commuter</option><option>Toyota Hiace Premio</option></select></label>
+        <label class="fld-w"><span class="fld-l">Pick-up point</span><input class="fld" id="dPick" placeholder="Hotel, address or airport" required=""/></label>
+        <label class="fld-w"><span class="fld-l">Start date and time</span><input class="fld" id="dStart" required="" type="datetime-local"/></label>
+      </div>
+      <div class="grp" data-s="Private Tour">
+        <div class="fld-step"><span class="fld-l" id="tPaxL">Number of people</span><div class="step"><button aria-label="Decrease Number of people" data-d="-1" data-step="tPax" type="button">−</button><input aria-labelledby="tPaxL" id="tPax" max="20" min="1" type="number" value="2" inputmode="numeric"/><button aria-label="Increase Number of people" data-d="1" data-step="tPax" type="button">+</button></div></div>
+        <label class="fld-w"><span class="fld-l">Interests</span><textarea class="fld" id="tInt" placeholder="e.g. beaches, temples, waterfalls, cafés, a sunrise hike…" required="" rows="3"></textarea></label>
+        <label class="fld-w"><span class="fld-l">When do you want to go?</span><input class="fld" id="tDate" required="" type="date"/></label>
+        <label class="fld-w"><span class="fld-l">Guide language <i>(optional)</i></span><select class="fld" id="tLang"><option value="">No preference</option><option>English</option><option>French</option><option>Korean</option><option>Chinese</option><option>Japanese</option></select></label>
+      </div>
+      <p aria-live="polite" class="form-error" id="formError" role="alert"></p>
+      <button class="pill pill-amber pill-full" type="submit">Send enquiry on WhatsApp</button>
+      <p class="fld-note">This opens WhatsApp with your details. Nothing is booked until our admin confirms availability and the price with you.</p>
+    </form>
+  </div>
+</section>
+
 </main>
-<footer class="bg-deep text-white/75">
-<div class="wrap py-14 pb-24 grid fgrid fg-4 gap-10">
-<div><a class="text-2xl font-extrabold text-white" href="./">Catch<span class="text-amber">Ride.</span></a><p class="mt-3">Car rental, airport transfer and trip planning in Bali with a clean fleet, clear rates and friendly service.</p></div>
-<div><h2 class="font-bold text-white">Services</h2><ul class="mt-3 space-y-2"><li><a class="hover:text-amber" href="car-rental/">Car Rental</a></li><li><a class="hover:text-amber" href="private-charter/">Private Charter</a></li><li><a class="hover:text-amber" href="airport-transfer/">Airport Transfer</a></li><li><a class="hover:text-amber" href="tours/">Tours &amp; Trip Planning</a></li></ul></div>
-<div><h2 class="font-bold text-white">Company</h2><ul class="mt-3 space-y-2"><li><a class="hover:text-amber" href="about/">About</a></li><li><a class="hover:text-amber" href="faq/">FAQ</a></li><li><a class="hover:text-amber" href="contact/">Contact</a></li></ul></div>
-<div><h2 class="font-bold text-white">Hours &amp; Area</h2><p class="mt-3">Open 24 hours, every day</p><p>Service area: all of Bali</p>
-<p class="mt-3"><a class="inline-flex items-center gap-2 hover:text-amber" href="tel:+6281586187875"><i aria-hidden="true" class="w-4 h-4" data-lucide="phone"></i> +62 815 8618 7875</a></p>
-<p class="mt-1"><a class="inline-flex items-center gap-2 hover:text-amber" href="mailto:hello.catchride@gmail.com"><i aria-hidden="true" class="w-4 h-4" data-lucide="mail"></i> hello.catchride@gmail.com</a></p>
-<div class="mt-4 flex gap-3"><a aria-label="CatchRide on Instagram" class="w-10 h-10 rounded-full bg-white/10 hover:bg-amber hover:text-forest grid place-items-center" href="https://instagram.com/catchride.bali" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r=".5"></circle></svg></a><a aria-label="CatchRide on Facebook" class="w-10 h-10 rounded-full bg-white/10 hover:bg-amber hover:text-forest grid place-items-center" href="https://facebook.com/catchride.bali" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a></div></div>
-</div>
-<div class="border-t border-white/10 py-5 text-center text-sm">© <span data-year="">2026</span> CatchRide. All rights reserved.</div>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="./">Catch<span>Ride.</span></a>
+      <p>Car rental, airport transfer and trip planning in Bali.</p>
+    </div>
+    <div><h2>Services</h2><a href="car-rental/">Car Rental</a><a href="private-charter/">Private Charter</a><a href="airport-transfer/">Airport Transfer</a><a href="tours/">Tours &amp; Trip Planning</a></div>
+    <div><h2>Company</h2><a href="about/">About</a><a href="faq/">FAQ</a><a href="contact/">Contact</a></div>
+    <div><h2>Hours &amp; area</h2><p>Open 24 hours, every day<br/>Pick-up anywhere in Bali</p><a href="tel:+6281586187875">+62 815 8618 7875</a><a href="mailto:hello.catchride@gmail.com">hello.catchride@gmail.com</a></div>
+  </div>
+  <div class="wrap foot-base"><p>© <span data-year>2026</span> CatchRide</p><button class="textlink" type="button" data-top>Back to top</button></div>
 </footer>
+
+<!-- Phone-only booking bar -->
+<div class="floatbar">
+  <a class="pill pill-white" href="#book">Book a ride</a>
+  <a class="wa" data-wa href="https://wa.me/6281586187875" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.1L2 22l5-1.3A11 11 0 0 0 20.5 3.5ZM12 20a9 9 0 0 1-4.6-1.3l-.3-.2-3 .8.8-2.9-.2-.3A9 9 0 1 1 12 20Zm4.9-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-3.6-3.2c-.3-.5.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-2c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z" fill="currentColor"/></svg></a>
+</div>
+
 <script src="js/tracking.js"></script>
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
-<script src="js/navigation.js"></script>
 <script src="js/booking.js"></script>
-<script src="js/reviews.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

@@ -1,10 +1,10 @@
-/* CatchRide concept: hero crossfade (5 s autoplay), swipe rails with drag + arrows, running text, quick WhatsApp booking. */
+/* CatchRide homepage: menu, hero crossfade (5 s autoplay), fleet cards from data.js that swipe or drag,
+   running text and guest reviews. main.js handles WhatsApp links, the year and UTM carry-over;
+   booking.js runs the enquiry form. */
 (function(){
-  var C=window.CATCHRIDE||{},WA=C.waNumber||'6281586187875';
+  var C=window.CATCHRIDE||{};
   var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var wa=function(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)};
-  document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()});
-  document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(C.helloMsg||'Hello CatchRide');a.target='_blank';a.rel='noopener noreferrer'});
+  var esc=function(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   var top=document.querySelector('[data-top]');if(top)top.addEventListener('click',function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
 
   // Menu: open/close, Escape closes and returns focus, page scroll locked while open.
@@ -45,16 +45,14 @@
   // Fleet cards from data.js, so prices stay in one place.
   var rail=document.getElementById('fleet');
   if(rail&&C.fleet){
-    var esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
     rail.innerHTML=C.fleet.map(function(cat){return cat.units.map(function(u){
       var spec=u.spec.split(' · ').slice(0,2).join(', ');
       var per=u.per.indexOf('10h')===0?'10 hours, driver and fuel':u.per;
       var drv=u.p10?'<p class="card-d">With driver and fuel: '+esc(u.p10)+' for 10 hours</p>':(cat.svc==='Private Charter'||u.driverOnly?'<p class="card-d">Driver included</p>':'');
-      var link='../?svc='+encodeURIComponent(cat.svc)+'&unit='+encodeURIComponent(u.n)+'#book';
-      return '<li class="card"><div class="card-img"><span class="card-tag">'+esc(cat.t)+'</span><img src="../'+esc(u.img)+'" alt="'+esc(u.n)+'" loading="lazy" width="800" height="500"></div>'+
+      return '<li class="card"><div class="card-img"><span class="card-tag">'+esc(cat.t)+'</span><img src="'+esc(u.img)+'" alt="'+esc(u.n)+'" loading="lazy" width="800" height="500"></div>'+
         '<div class="card-body"><h3 class="card-t">'+esc(u.n)+'</h3><p class="card-s">'+esc(spec)+'</p>'+
         '<p class="card-p"><b>'+esc(u.price)+'</b><span>/ '+esc(per)+'</span></p>'+drv+
-        '<div class="card-act"><a class="pill pill-line" href="'+link+'">Book this car</a></div></div></li>';
+        '<div class="card-act"><button class="pill pill-line" type="button" data-book-svc="'+esc(cat.svc)+'" data-book-unit="'+esc(u.n)+'">Book this car</button></div></div></li>';
     }).join('')}).join('');
   }
 
@@ -78,10 +76,19 @@
   if(t){var items=['Open 24 hours','Pick-up anywhere in Bali','Airport transfers','Self drive or with a driver','Hiace charters for groups','Guides in 5 languages'];
     var run='<span>'+items.map(function(x){return x+'<i></i>'}).join('')+'</span>';t.innerHTML=run+run}
 
-  // Quick booking: hands off to WhatsApp with the chosen service and date.
-  var f=document.getElementById('quickBook');
-  if(f){var d=document.getElementById('qDate'),n=new Date();d.min=n.toISOString().slice(0,10);
-    f.addEventListener('submit',function(e){e.preventDefault();var s=document.getElementById('qSvc').value;
-      var day=d.value?new Date(d.value+'T00:00').toLocaleDateString('en-GB',{dateStyle:'full'}):'';
-      open(wa("Hello CatchRide, I'd like to enquire about *"+s+"*"+(day?" on "+day:"")+". Please confirm availability and the price. Thank you!"),'_blank','noopener')})}
+  // "Book this car" fills in the enquiry form below and moves to it.
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('[data-book-svc]');if(!b||!window.CRBooking)return;
+    CRBooking.pick(b.dataset.bookSvc,b.dataset.bookUnit);CRBooking.scrollToForm();
+  });
+
+  // Guest reviews from data.js: one review shows as a large quote, several as a swipeable row.
+  var R=(C.reviews&&C.reviews.items||[]).filter(function(r){return r&&r.text}),rv=document.getElementById('reviews');
+  if(rv&&R.length){
+    var stars=function(n){n=Math.max(0,Math.min(5,Math.round(n||5)));return '<p class="stars" role="img" aria-label="'+n+' out of 5 stars">'+'★★★★★'.slice(0,n)+'<span>'+'★★★★★'.slice(n)+'</span></p>'};
+    var list=rv.querySelector('[data-quotes]');
+    list.className='quote-list'+(R.length>1?' quote-rail':'');
+    list.innerHTML=R.map(function(r){return '<figure class="q">'+stars(r.rating)+'<blockquote>“'+esc(r.text)+'”</blockquote><figcaption>'+esc([r.name,r.date].filter(Boolean).join(', '))+(r.trip?'<span>'+esc(r.trip)+'</span>':'')+'</figcaption></figure>'}).join('');
+    rv.hidden=false;
+  }
 })();
