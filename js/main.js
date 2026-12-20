@@ -1,4 +1,4 @@
-/* CatchRide shared behaviour: icons, reveal, WhatsApp links, UTM carry-over */
+/* CatchRide shared behaviour: the year, WhatsApp links and UTM carry-over */
 (function(){
   var C=window.CATCHRIDE||{};
   document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()});
@@ -35,19 +35,4 @@
     var qs=q.toString();
     return base+(qs?'?'+qs:'')+hash;
   }
-
-  // Scroll reveal
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
-    document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
-  }else{document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})}
-
-
-  // Fleet photos: if a photo file is missing, show the "Photo coming soon" tile instead of a broken image.
-  function sweepImgs(){document.querySelectorAll('.vehicle-img img').forEach(function(i){if(i.complete&&i.naturalWidth===0&&window.crImgFail)crImgFail(i)})}
-  sweepImgs();window.addEventListener('load',sweepImgs);
-
-  window.crIcons=function(){if(window.lucide)lucide.createIcons()};
-  window.addEventListener('load',crIcons);
-  if(window.lucide)crIcons();
 })();
