@@ -67,7 +67,9 @@
     var down=false,sx=0,sl=0,moved=0;
     r.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=r.scrollLeft});
     addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));if(moved>5)r.classList.add('dragging');r.scrollLeft=sl-dx});
-    addEventListener('pointerup',function(){if(!down)return;down=false;if(r.classList.contains('dragging')){r.classList.remove('dragging');var c=r.querySelector('.card');if(c){var w=c.getBoundingClientRect().width+16;r.scrollTo({left:Math.round(r.scrollLeft/w)*w,behavior:reduce?'auto':'smooth'})}}});
+    // The click that ends a drag fires right after pointerup; clear the flag once it has been handled,
+    // so later clicks, key presses and taps (e.g. "Book this car") are never swallowed.
+    addEventListener('pointerup',function(){if(!down)return;down=false;setTimeout(function(){moved=0},0);if(r.classList.contains('dragging')){r.classList.remove('dragging');var c=r.querySelector('.card');if(c){var w=c.getBoundingClientRect().width+16;r.scrollTo({left:Math.round(r.scrollLeft/w)*w,behavior:reduce?'auto':'smooth'})}}});
     r.addEventListener('click',function(e){if(moved>5){e.preventDefault();e.stopPropagation()}},true);
   });
 

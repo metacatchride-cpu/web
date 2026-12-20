@@ -183,6 +183,11 @@ textarea.fld{resize:vertical;min-height:6rem}
 .foot-in>div{display:flex;flex-direction:column;gap:.35rem;font-size:.9rem;color:var(--muted)}
 .foot-in a:hover{color:var(--amber-hi)}
 .foot-in .logo{margin-bottom:.4rem}
+.foot-social{display:flex;gap:.6rem;margin-top:.75rem}
+.foot-social a{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);color:var(--stone);transition:background-color .2s,color .2s,box-shadow .2s}
+.foot-social a:hover{background:var(--amber);color:var(--deep);box-shadow:none}
+.foot-social svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.foot-social a:last-child svg{fill:currentColor;stroke:none}
 .foot-base{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-block:1.25rem;font-size:.8rem;color:var(--muted)}
 @media(min-width:64rem){.foot{padding-bottom:0}}
 
