@@ -36,12 +36,12 @@
       if(!badge&&(u.driverOnly||cat.svc==='Private Charter'))badge=I.wheel+'Driver included';
       var base=u.img.split('/').pop().replace('.webp','');
       var per=u.per.indexOf('10h')===0?'10 hours, driver and fuel':u.per;
-      var drv=u.p10?'<p class="cc-driver">With driver and fuel: <b>'+esc(u.p10)+'</b> for 10 hours</p>':'<p class="cc-driver">Driver included</p>';
+      var drv=u.p10?'<p class="cc-driver">With driver and fuel: <b>'+esc(u.p10)+'</b> for 10 hours</p>':u.p6?'<p class="cc-driver">Half day: <b>'+esc(u.p6)+'</b> for 6 hours</p>':'';
       return '<li class="car-card"><div class="cc-head"><h3 class="cc-name">'+esc(u.n)+'</h3><p class="cc-cat">'+esc(cat.t)+'</p>'+
         (badge?'<span class="cc-badge">'+badge+'</span>':'')+'<ul class="cc-specs" role="list">'+chips+'</ul></div>'+
         '<div class="cc-car"><span class="cc-shot"><img src="assets/images/fleet/cut/'+base+'-lg.webp" srcset="assets/images/fleet/cut/'+base+'-560.webp 560w, assets/images/fleet/cut/'+base+'-lg.webp 1100w" sizes="(min-width: 64rem) 30vw, 82vw" alt="'+esc(u.n)+'" loading="lazy" decoding="async"></span></div>'+
         '<div class="cc-foot"><p class="cc-price"><b>'+esc(u.price).replace(/^IDR\s+/,'<small>IDR</small> ')+'</b><span>/ '+esc(per)+'</span></p>'+drv+
-        '<button class="pill pill-line" type="button" data-book-svc="'+esc(cat.svc)+'" data-book-unit="'+esc(u.n)+'">Book this car</button></div></li>';
+        '<button class="pill pill-line" type="button" data-book-svc="'+esc(cat.svc)+'" data-book-unit="'+esc(u.n)+'">'+(cat.svc==='Private Charter'?'Book this van':'Book this car')+'</button></div></li>';
     }).join('')}).join('');
   }
 

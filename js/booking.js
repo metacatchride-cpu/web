@@ -6,8 +6,8 @@
   var SERVICES=['Airport Transfer','Car Rental','Private Charter','Private Tour'];
   // Old names still work for bookmarked links and ads.
   var LEGACY={'Self Drive':'Car Rental','With Driver':'Private Charter'};
-  var hints={'Airport Transfer':'Share your guests, luggage, arrival date and destination. We confirm availability and the price on WhatsApp.',
-    'Car Rental':'Pick a car, how many vehicles you need, and your pick-up and return dates. Choose with or without a driver. Please read the car rental terms before you book.',
+  var hints={'Airport Transfer':'Tell us how many guests and bags, your arrival date and your destination. We confirm availability and the price on WhatsApp.',
+    'Car Rental':'Pick a car, how many cars you need, and your pick-up and return dates. Choose with or without a driver. Please read the car rental terms before you book.',
     'Private Charter':'A Hiace van and driver for groups, ready at your pick-up point. For a smaller car with a driver, choose Car Rental.',
     'Private Tour':'A tour shaped around your interests, with a guide who speaks your language.'};
   var pref='';
