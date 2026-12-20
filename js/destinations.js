@@ -13,7 +13,7 @@
   function upd(){
     var on=sel.size>0;
     $('cnt').textContent=sel.size;
-    var bar=$('bar');bar.classList.toggle('translate-y-[140%]',!on);bar.classList.toggle('opacity-0',!on);bar.classList.toggle('pointer-events-none',!on);
+    var bar=$('bar');bar.classList.toggle('is-hidden',!on);
     bar.setAttribute('aria-hidden',on?'false':'true');
     var fw=$('floatWa');if(fw)fw.style.bottom=on?'6rem':'';
     var s=$('planSummary');
