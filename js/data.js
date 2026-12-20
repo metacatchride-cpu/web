@@ -33,6 +33,16 @@ window.CATCHRIDE={
      "p6": "IDR 450,000"
     },
     {
+     "id": "toyota-raize",
+     "n": "Toyota Raize",
+     "price": "IDR 350,000",
+     "per": "24 hrs",
+     "spec": "5 Seats · Automatic · Petrol",
+     "img": "assets/images/fleet/toyota-raize.webp",
+     "p10": "IDR 700,000",
+     "p6": "IDR 500,000"
+    },
+    {
      "id": "all-new-xenia-22-25",
      "n": "All New Xenia",
      "price": "IDR 375,000",
