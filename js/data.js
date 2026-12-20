@@ -14,7 +14,7 @@ window.CATCHRIDE={
    "units": [
     {
      "id": "toyota-agya-21-24",
-     "n": "Toyota Agya 21'-24'",
+     "n": "Toyota Agya",
      "price": "IDR 300,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
@@ -24,8 +24,8 @@ window.CATCHRIDE={
     },
     {
      "id": "honda-brio-satya-21-26",
-     "n": "Honda Brio Satya 21'-26'",
-     "price": "IDR 325,000",
+     "n": "Honda Brio Satya",
+     "price": "IDR 350,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
      "img": "assets/images/fleet/honda-brio-satya.webp",
@@ -34,7 +34,7 @@ window.CATCHRIDE={
     },
     {
      "id": "all-new-xenia-22-25",
-     "n": "All New Xenia 22'-25'",
+     "n": "All New Xenia",
      "price": "IDR 350,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Petrol",
@@ -44,7 +44,7 @@ window.CATCHRIDE={
     },
     {
      "id": "toyota-veloz-hybrid-26",
-     "n": "Toyota Veloz Hybrid 26'",
+     "n": "Toyota Veloz Hybrid",
      "price": "IDR 475,000",
      "per": "24 hrs",
      "spec": "7 Seats · Automatic · Hybrid",
@@ -75,7 +75,7 @@ window.CATCHRIDE={
    "units": [
     {
      "id": "honda-hr-v-21",
-     "n": "Honda HR-V 21'",
+     "n": "Honda HR-V",
      "price": "IDR 650,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
@@ -85,7 +85,7 @@ window.CATCHRIDE={
     },
     {
      "id": "hyundai-creta-prime-22",
-     "n": "Hyundai Creta Prime 22'",
+     "n": "Hyundai Creta Prime",
      "price": "IDR 650,000",
      "per": "24 hrs",
      "spec": "5 Seats · Automatic · Petrol",
@@ -136,7 +136,7 @@ window.CATCHRIDE={
     },
     {
      "id": "toyota-fortuner-gr-sport-22-24",
-     "n": "Toyota Fortuner GR Sport 22'-24'",
+     "n": "Toyota Fortuner GR Sport",
      "price": "IDR 1,100,000",
      "per": "calendar day",
      "spec": "7 Seats · Automatic · Petrol",
@@ -146,7 +146,7 @@ window.CATCHRIDE={
     },
     {
      "id": "mitsubishi-pajero-sport-22-23",
-     "n": "Mitsubishi Pajero Sport 22'-23'",
+     "n": "Mitsubishi Pajero Sport",
      "price": "IDR 1,100,000",
      "per": "calendar day",
      "spec": "7 Seats · Automatic · Petrol",
@@ -156,7 +156,7 @@ window.CATCHRIDE={
     },
     {
      "id": "toyota-alphard-facelift-23",
-     "n": "Toyota Alphard Facelift 23'",
+     "n": "Toyota Alphard Facelift",
      "price": "IDR 2,800,000",
      "per": "10h include driver + gas",
      "spec": "7 Seats VIP · Automatic · Petrol · Driver included",
