@@ -1,5 +1,5 @@
-/* CatchRide site script (every page): menu, hero crossfade (5 s autoplay), homepage fleet cards from data.js
-   that swipe or drag, running text (items from data-items) and guest reviews. main.js handles WhatsApp links, the year and UTM carry-over;
+/* CatchRide site script (every page): menu, homepage fleet cards from data.js that swipe or drag,
+   running text (items from data-items), guest reviews and the car rental category bar. main.js handles WhatsApp links, the year and UTM carry-over;
    booking.js runs the enquiry form. */
 (function(){
   var C=window.CATCHRIDE||{};
@@ -14,33 +14,6 @@
     menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){set(false);mb.focus()}});
     matchMedia('(min-width:64rem)').addEventListener('change',function(m){if(m.matches)set(false)})}
-
-  // Hero: crossfading slides, dots, arrows, swipe, autoplay that pauses on hover/focus and when the tab is hidden.
-  document.querySelectorAll('[data-fade]').forEach(function(root){
-    var slides=[].slice.call(root.querySelectorAll('.slide')),dots=root.querySelector('.dots'),i=0,timer;
-    slides.forEach(function(s,n){
-      var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label','Slide '+(n+1));
-      b.addEventListener('click',function(){go(n,true)});dots.appendChild(b);
-      s.querySelectorAll('a').forEach(function(a){a.tabIndex=n?-1:0});
-    });
-    function go(n,user){
-      slides[i].classList.remove('is-on');slides[i].setAttribute('aria-hidden','true');slides[i].querySelectorAll('a').forEach(function(a){a.tabIndex=-1});
-      i=(n+slides.length)%slides.length;
-      slides[i].classList.add('is-on');slides[i].removeAttribute('aria-hidden');slides[i].querySelectorAll('a').forEach(function(a){a.tabIndex=0});
-      [].forEach.call(dots.children,function(d,k){d.setAttribute('aria-selected',k===i)});
-      if(user)restart();
-    }
-    function restart(){clearInterval(timer);if(!reduce)timer=setInterval(function(){go(i+1)},5000)}
-    root.querySelector('.prev').addEventListener('click',function(){go(i-1,true)});
-    root.querySelector('.next').addEventListener('click',function(){go(i+1,true)});
-    root.addEventListener('mouseenter',function(){clearInterval(timer)});root.addEventListener('mouseleave',restart);
-    root.addEventListener('focusin',function(){clearInterval(timer)});root.addEventListener('focusout',restart);
-    document.addEventListener('visibilitychange',function(){document.hidden?clearInterval(timer):restart()});
-    var x0=null;root.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
-    root.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1),true);x0=null});
-    slides.forEach(function(s,n){if(n)s.setAttribute('aria-hidden','true')});
-    go(0);restart();
-  });
 
   // Fleet cards from data.js, so prices stay in one place.
   var rail=document.getElementById('fleet');
@@ -84,13 +57,25 @@
     CRBooking.pick(b.dataset.bookSvc,b.dataset.bookUnit);CRBooking.scrollToForm();
   });
 
-  // Guest reviews from data.js: one review shows as a large quote, several as a swipeable row.
+  // Guest reviews from data.js, shown as a row of cards (swipe when there are several).
   var R=(C.reviews&&C.reviews.items||[]).filter(function(r){return r&&r.text}),rv=document.getElementById('reviews');
   if(rv&&R.length){
     var stars=function(n){n=Math.max(0,Math.min(5,Math.round(n||5)));return '<p class="stars" role="img" aria-label="'+n+' out of 5 stars">'+'★★★★★'.slice(0,n)+'<span>'+'★★★★★'.slice(n)+'</span></p>'};
     var list=rv.querySelector('[data-quotes]');
-    list.className='quote-list'+(R.length>1?' quote-rail':'');
     list.innerHTML=R.map(function(r){return '<figure class="q">'+stars(r.rating)+'<blockquote>“'+esc(r.text)+'”</blockquote><figcaption>'+esc([r.name,r.date].filter(Boolean).join(', '))+(r.trip?'<span>'+esc(r.trip)+'</span>':'')+'</figcaption></figure>'}).join('');
     rv.hidden=false;
+  }
+
+  // Car rental category bar: mark the category currently on screen.
+  var cn=document.querySelector('[data-cat-nav]');
+  if(cn&&'IntersectionObserver' in window){
+    var links=[].slice.call(cn.querySelectorAll('a[href^="#"]')),seen={};
+    var mark=function(id){links.forEach(function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})};
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){seen[e.target.id]=e.isIntersecting});
+      var cur=links.map(function(a){return a.getAttribute('href').slice(1)}).filter(function(id){return seen[id]})[0];
+      if(cur)mark(cur);
+    },{rootMargin:'-30% 0px -60% 0px'});
+    links.forEach(function(a){var t=document.getElementById(a.getAttribute('href').slice(1));if(t)io.observe(t)});
   }
 })();
