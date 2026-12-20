@@ -1,6 +1,6 @@
 /* Business data (fleet, prices, destinations). Edit prices here. The "p10" field is the "price / 10h include driver + gas" shown on every car rental card and in the details pop-up, so changing it here updates both. "p6" is the 6-hour (half day) price with driver + gas. "driverOnly": true means the car is never rented as self drive; the booking form switches to With driver. Fleet photos live in assets/images/fleet/ (file name = the "img" path below). */
 window.CATCHRIDE={
- "waNumber": "628586187875",
+ "waNumber": "6285186187875",
  "helloMsg": "Hello CatchRide, I'd like to book a vehicle in Bali. Please share availability and rates.",
  "fleet": [
   {
