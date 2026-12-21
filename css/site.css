@@ -374,6 +374,12 @@ textarea.fld{resize:vertical;min-height:6rem}
 /* Larger default text: let the booking columns and fields shrink instead of pushing past the screen */
 .book-grid>*,.book-form>*,.grp>*,.fld-row>*{min-width:0}
 .fld{min-width:0;max-width:100%}
+/* iPhone Safari gives date and time fields a built-in minimum width and native styling that ignore
+   width:100%, so they ran past the form and stood taller than the other fields. Reset them to behave
+   like every other field; tapping still opens the native date picker. */
+input.fld[type=date],input.fld[type=datetime-local]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;max-width:100%;text-align:left}
+input.fld[type=date]::-webkit-date-and-time-value,input.fld[type=datetime-local]::-webkit-date-and-time-value{min-height:1.25em;margin:0;text-align:left}
+input.fld[type=date]::-webkit-datetime-edit,input.fld[type=datetime-local]::-webkit-datetime-edit,input.fld[type=date]::-webkit-datetime-edit-fields-wrapper,input.fld[type=datetime-local]::-webkit-datetime-edit-fields-wrapper{padding:0}
 /* Very large text settings: let the header wrap rather than push past the screen */
 .head-in{flex-wrap:wrap;height:auto;min-height:4rem;row-gap:.25rem}
 .head-in>*{min-width:0}
