@@ -445,8 +445,28 @@ h1,h2,h3,.bar-title{overflow-wrap:break-word}
 .cc-shot::before{content:"";position:absolute;left:50%;top:50%;width:150%;aspect-ratio:1.9;transform:translate(-50%,-50%);border-radius:50%;z-index:-2;pointer-events:none;
   background:radial-gradient(closest-side,rgba(196,210,205,.95) 0%,rgba(150,168,161,.7) 30%,rgba(86,106,99,.32) 60%,rgba(29,45,40,0) 100%)}
 /* Floor shadow under the wheels */
-.cc-shot::after{content:"";position:absolute;left:8%;right:8%;bottom:-3%;height:12%;border-radius:50%;background:rgba(0,0,0,.6);filter:blur(9px);z-index:-1;pointer-events:none}
+.cc-shot::after{content:"";position:absolute;left:8%;right:8%;bottom:calc(var(--sink,0%) - 3%);height:12%;border-radius:50%;background:rgba(0,0,0,.6);filter:blur(9px);z-index:-1;pointer-events:none}
 .cc-car img{display:block;width:100%;height:auto;object-fit:contain;transition:transform .5s var(--ease)}
+/* Each cutout has its own gap (baked shadow) under the tyres. --sink is that gap as a share of the photo's
+   height, read from each image, so every car's tyres touch the same floor line. A new car without a
+   line here sits on its photo's bottom edge. */
+.cc-shot{translate:0 var(--sink,0%)}
+.cc-shot:has(img[src*="cut/all-new-xenia-"]){--sink:0.70%}
+.cc-shot:has(img[src*="cut/honda-brio-satya-"]){--sink:5.85%}
+.cc-shot:has(img[src*="cut/honda-hr-v-"]){--sink:1.15%}
+.cc-shot:has(img[src*="cut/hyundai-creta-prime-"]){--sink:1.58%}
+.cc-shot:has(img[src*="cut/mitsubishi-new-xpander-"]){--sink:2.60%}
+.cc-shot:has(img[src*="cut/mitsubishi-pajero-sport-"]){--sink:0.69%}
+.cc-shot:has(img[src*="cut/toyota-agya-"]){--sink:6.28%}
+.cc-shot:has(img[src*="cut/toyota-alphard-facelift-"]){--sink:4.91%}
+.cc-shot:has(img[src*="cut/toyota-fortuner-gr-sport-"]){--sink:4.18%}
+.cc-shot:has(img[src*="cut/toyota-hiace-commuter-"]){--sink:6.22%}
+.cc-shot:has(img[src*="cut/toyota-hiace-premio-"]){--sink:4.81%}
+.cc-shot:has(img[src*="cut/toyota-innova-reborn-g-"]){--sink:0.96%}
+.cc-shot:has(img[src*="cut/toyota-innova-zenix-g-"]){--sink:3.64%}
+.cc-shot:has(img[src*="cut/toyota-innova-zenix-q-"]){--sink:1.49%}
+.cc-shot:has(img[src*="cut/toyota-raize-"]){--sink:1.54%}
+.cc-shot:has(img[src*="cut/toyota-veloz-hybrid-"]){--sink:1.42%}
 .car-card:hover .cc-car img{transform:translateX(1.5%)}
 .cc-foot{margin-top:auto;padding:0 1.25rem 1.25rem;display:flex;flex-direction:column;gap:.3rem}
 .cc-price{display:flex;align-items:baseline;gap:.4rem;flex-wrap:wrap}
@@ -457,6 +477,14 @@ h1,h2,h3,.bar-title{overflow-wrap:break-word}
 .cc-driver b{color:var(--stone);font-weight:600;font-variant-numeric:tabular-nums}
 .cc-foot .pill{align-self:flex-start;margin-top:.65rem}
 .rail .car-card{scroll-snap-align:start}
+/* Cards in a row share header, photo and price rows, so every car stands on the same floor line
+   whatever the name length or badge. The price row then keeps buttons level too. */
+@supports (grid-template-rows:subgrid){
+  .card-grid .car-card,.rail .car-card{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+  .card-grid .car-card .cc-foot,.rail .car-card .cc-foot{margin-top:0}
+  .card-grid .car-card .cc-foot .pill,.rail .car-card .cc-foot .pill{margin-top:auto}
+  .card-grid .car-card .cc-driver,.rail .car-card .cc-driver{margin-bottom:.35rem}
+}
 
 /* Phones: each category is a swipeable row of big cards, with the next card peeking in */
 @media(max-width:39.99rem){
