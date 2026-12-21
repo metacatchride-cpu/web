@@ -139,7 +139,7 @@ window.CATCHRIDE={
      "n": "Toyota Innova Zenix Q",
      "price": "IDR 1,000,000",
      "per": "calendar day",
-     "spec": "7 Seats Captain · Automatic · Hybrid",
+     "spec": "7 Captain Seats · Automatic · Hybrid",
      "img": "assets/images/fleet/toyota-innova-zenix-q.webp",
      "p10": "IDR 1,500,000",
      "p6": "IDR 1,050,000"
@@ -169,7 +169,7 @@ window.CATCHRIDE={
      "n": "Toyota Alphard Facelift",
      "price": "IDR 2,800,000",
      "per": "10h include driver + gas",
-     "spec": "7 Seats VIP · Automatic · Petrol · Driver included",
+     "spec": "7 VIP Seats · Automatic · Petrol · Driver included",
      "img": "assets/images/fleet/toyota-alphard-facelift.webp",
      "p6": "IDR 1,950,000",
      "driverOnly": true
